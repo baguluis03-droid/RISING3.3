@@ -1,0 +1,31 @@
+{
+  "version": "cover_rules_v1",
+  "release_cover_priority": [
+    "track.single_cover_asset when track_is_single == true",
+    "release.cover_asset for albums/EPs",
+    "artist.default_cover_asset",
+    "genre fallback cover"
+  ],
+  "rules": [
+    {
+      "case": "standalone_single",
+      "cover": "single.cover_asset",
+      "fallback": "artist.default_cover_asset"
+    },
+    {
+      "case": "album",
+      "cover": "album.cover_asset",
+      "fallback": "artist.default_cover_asset"
+    },
+    {
+      "case": "album_track",
+      "cover": "album.cover_asset",
+      "exception": "if track.is_single and track.single_cover_asset exists, use track.single_cover_asset"
+    },
+    {
+      "case": "ep",
+      "cover": "ep.cover_asset",
+      "fallback": "artist.default_cover_asset"
+    }
+  ]
+}

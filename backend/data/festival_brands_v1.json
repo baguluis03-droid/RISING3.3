@@ -1,0 +1,2281 @@
+{
+  "version": "3.0D5.1+3.0D5.2B15-monumentum-canon-event-foundation-v1|3.0D5.5F5C-economy",
+  "language_policy": "pt_br_primary_with_industry_terms",
+  "public_release_note": "Build dev/private usa nomes reais de festivais para imersão. Revisar licenças/IP-safe antes de publicação comercial.",
+  "brands": [
+    {
+      "id": "coachella",
+      "name": "Coachella",
+      "handle": "coachella",
+      "city": "Indio",
+      "market": "USA",
+      "country": "United States",
+      "tier": 5,
+      "week_window": [
+        15,
+        16
+      ],
+      "capacity": 125000,
+      "guarantee": 300000,
+      "production_cost": 52000,
+      "application_fee": 0,
+      "energy_cost": 42,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 5,
+      "application_threshold": 94,
+      "invite_threshold": 91,
+      "genres": [
+        "Pop",
+        "R&B",
+        "Hip-Hop/Rap",
+        "Alternative",
+        "Electronic"
+      ],
+      "identity": {
+        "primary": "#F6C177",
+        "secondary": "#E05A47",
+        "accent": "#111111",
+        "mood": "desert premium",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Coachella_2014_sunset_with_balloon_chain_and_Lightweaver.jpg?width=1600",
+        "logo_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Coachella_Valley_Music_and_Arts_Festival_logo.svg?width=900",
+        "image_credit": "Alan Paone / Wikimedia Commons",
+        "image_license": "CC BY 2.0",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "coachella"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música e Artes",
+        "duration": "2 finais de semana · 3 dias cada",
+        "duration_days": 3,
+        "founded_year": 1999,
+        "organizer": "Goldenvoice",
+        "age_range": "Todas as idades",
+        "venue": "Empire Polo Club",
+        "airport": "Palm Springs International Airport (PSP)",
+        "airport_distance": "Aproximadamente 40 km do local.",
+        "transport": "Shuttles oficiais, táxis, ridesharing e estacionamento disponível.",
+        "address": "81-800 Avenue 51, Indio, CA 92201",
+        "climate": {
+          "month": "ABRIL",
+          "temperature": 25,
+          "max": 32,
+          "min": 14,
+          "rain": 10,
+          "wind": 14,
+          "humidity": 22,
+          "condition": "Média histórica: céu limpo",
+          "icon": "sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "MÚSICA",
+            "description": "Curadoria entre pop, hip-hop, eletrônico, rock e novas cenas.",
+            "icon": "musical-notes-outline",
+            "color": "#D84CFF"
+          },
+          {
+            "title": "ARTES VISUAIS",
+            "description": "Instalações e cenografia transformam o espaço da edição.",
+            "icon": "color-palette-outline",
+            "color": "#F2A623"
+          },
+          {
+            "title": "DESERTO",
+            "description": "Clima, luz e paisagem fazem parte da identidade do festival.",
+            "icon": "sunny-outline",
+            "color": "#55F071"
+          },
+          {
+            "title": "CULTURA",
+            "description": "Moda, comunidade e repercussão ampliam o impacto do evento.",
+            "icon": "people-outline",
+            "color": "#E75BFF"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 2,
+        "total_event_days": 6
+      },
+      "institutional_history": {
+        "summary": "Desde 1999, o Coachella se tornou um dos festivais mais influentes do mundo, revelando talentos, criando momentos icônicos e definindo gerações.",
+        "founded_year": 1999,
+        "total_attendance": "3.8M+",
+        "total_artists": "1.250+",
+        "countries": "120+",
+        "moments": [
+          {
+            "year": 1999,
+            "title": "A PRIMEIRA EDIÇÃO",
+            "description": "O festival nasceu no deserto da Califórnia unindo música, arte e moda."
+          },
+          {
+            "year": 2007,
+            "title": "UMA ERA DE SHOWS ACLAMADOS",
+            "description": "Apresentações marcantes consolidaram a experiência no calendário global."
+          },
+          {
+            "year": 2012,
+            "title": "A ERA DOS HEADLINERS GLOBAIS",
+            "description": "Grandes nomes elevaram o festival ao topo da cultura pop."
+          },
+          {
+            "year": 2017,
+            "title": "UM NOVO PATAMAR CULTURAL",
+            "description": "Produção e performances históricas ampliaram seu impacto mundial."
+          },
+          {
+            "year": 2023,
+            "title": "A NOVA GERAÇÃO",
+            "description": "Novas sonoridades e públicos renovaram a relevância da marca."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "coachella-stage",
+          "name": "COACHELLA STAGE",
+          "subtitle": "Headliners e grandes shows",
+          "color": "#B52CFF",
+          "icon": "star-outline"
+        },
+        {
+          "id": "outdoor-theatre",
+          "name": "OUTDOOR THEATRE",
+          "subtitle": "Alternativo e indie",
+          "color": "#279BFF",
+          "icon": "planet-outline"
+        },
+        {
+          "id": "sonora",
+          "name": "SONORA",
+          "subtitle": "Eletrônico e house",
+          "color": "#45E66A",
+          "icon": "git-network-outline"
+        },
+        {
+          "id": "gobi",
+          "name": "GOBI",
+          "subtitle": "Hip hop, trap e urbano",
+          "color": "#FF8C24",
+          "icon": "flame-outline"
+        },
+        {
+          "id": "mojave",
+          "name": "MOJAVE",
+          "subtitle": "Techno e underground",
+          "color": "#FF3BA7",
+          "icon": "radio-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 650000,
+        "daily_capacity": 125000,
+        "edition_capacity": 750000,
+        "media_reach": 2000000,
+        "stage_count": 5,
+        "international_reach": "120+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 650000
+      },
+      "audience_total": 650000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 125000,
+        "schedule_days": 3,
+        "weekend_count": 2,
+        "total_event_days": 6,
+        "edition_capacity": 750000,
+        "projected_attendance": 650000,
+        "media_reach": 2000000,
+        "international_reach": "120+"
+      },
+      "projected_attendance": 650000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "COACHELLA VALLEY\nMUSIC AND ARTS FESTIVAL",
+        "description": "No universo do Rising Star, o Coachella combina música, artes visuais e cultura de deserto em uma vitrine de alto prestígio. A edição reúne grandes headliners, descobertas e produção premium em múltiplos palcos.",
+        "highlights": [
+          {
+            "title": "ATMOSFERA\nDE DESERTO",
+            "icon": "sunny-outline"
+          },
+          {
+            "title": "ARTE E\nCENOGRAFIA",
+            "icon": "color-palette-outline"
+          },
+          {
+            "title": "PÚBLICO\nGLOBAL",
+            "icon": "people-outline"
+          },
+          {
+            "title": "CURADORIA\nDE PRESTÍGIO",
+            "icon": "sparkles-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "lollapalooza",
+      "name": "Lollapalooza",
+      "handle": "lollapalooza",
+      "city": "Chicago",
+      "market": "USA",
+      "country": "United States",
+      "tier": 5,
+      "week_window": [
+        30,
+        31
+      ],
+      "capacity": 100000,
+      "guarantee": 260000,
+      "production_cost": 42000,
+      "application_fee": 0,
+      "energy_cost": 38,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 4,
+      "application_threshold": 90,
+      "invite_threshold": 86,
+      "genres": [
+        "Pop",
+        "Alternative",
+        "Hip-Hop/Rap",
+        "Electronic",
+        "Rock"
+      ],
+      "identity": {
+        "primary": "#00C2FF",
+        "secondary": "#FF3DA5",
+        "accent": "#050505",
+        "mood": "urban festival",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lollapalooza_Grant_Park_Chicago.jpg?width=1600",
+        "logo_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lollapalooza_logo.svg?width=900",
+        "image_credit": "Wikimedia Commons",
+        "image_license": "temporary dev reference",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "lollapalooza"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música e Cultura",
+        "duration": "3 dias",
+        "duration_days": 3,
+        "founded_year": 1991,
+        "organizer": "C3 Presents",
+        "age_range": "Todas as idades",
+        "venue": "Grant Park",
+        "airport": "Chicago O’Hare International Airport (ORD)",
+        "airport_distance": "Aproximadamente 29 km do local.",
+        "transport": "Transporte público, shuttle, táxi e ridesharing.",
+        "address": "Grant Park, Chicago, Estados Unidos",
+        "climate": {
+          "month": "AGOSTO",
+          "temperature": 24,
+          "max": 29,
+          "min": 18,
+          "rain": 20,
+          "wind": 12,
+          "humidity": 54,
+          "condition": "Média histórica: parcialmente nublado",
+          "icon": "partly-sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "PALCOS",
+            "description": "Programação simultânea distribuída por áreas do parque.",
+            "icon": "apps-outline",
+            "color": "#23D0C4"
+          },
+          {
+            "title": "PARQUE",
+            "description": "Natureza e produção urbana dividem o mesmo espaço.",
+            "icon": "leaf-outline",
+            "color": "#58E15C"
+          },
+          {
+            "title": "CULTURA",
+            "description": "Arte, gastronomia e ativações conectadas ao público jovem.",
+            "icon": "color-palette-outline",
+            "color": "#FFC941"
+          },
+          {
+            "title": "DESCOBERTA",
+            "description": "Novos artistas dividem atenção com atrações globais.",
+            "icon": "radio-outline",
+            "color": "#FF6E77"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3
+      },
+      "institutional_history": {
+        "summary": "Desde 1991, Lollapalooza constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 1991,
+        "total_attendance": "4.5M+",
+        "total_artists": "2.000+",
+        "countries": "80+",
+        "moments": [
+          {
+            "year": 1991,
+            "title": "A ORIGEM ITINERANTE",
+            "description": "A marca nasce com identidade alternativa e espírito de descoberta."
+          },
+          {
+            "year": 2005,
+            "title": "CHICAGO COMO CASA",
+            "description": "A edição urbana consolida um formato anual de grande parque."
+          },
+          {
+            "year": 2012,
+            "title": "EXPANSÃO DE CENAS",
+            "description": "Novos gêneros e públicos ampliam a diversidade do line-up."
+          },
+          {
+            "year": 2018,
+            "title": "CULTURA DE FESTIVAL",
+            "description": "Música, arte e ativações reforçam a experiência além dos palcos."
+          },
+          {
+            "year": 2024,
+            "title": "NOVA GERAÇÃO",
+            "description": "Artistas emergentes e headliners globais dividem protagonismo."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "grant-main",
+          "name": "GRANT PARK MAIN",
+          "subtitle": "Headliners e grandes shows",
+          "color": "#00C2FF",
+          "icon": "star-outline"
+        },
+        {
+          "id": "lake-shore",
+          "name": "LAKE SHORE",
+          "subtitle": "Pop, rock e alternativo",
+          "color": "#FF3DA5",
+          "icon": "water-outline"
+        },
+        {
+          "id": "grove",
+          "name": "THE GROVE",
+          "subtitle": "Indie e novas cenas",
+          "color": "#00E676",
+          "icon": "leaf-outline"
+        },
+        {
+          "id": "perry",
+          "name": "PERRY’S",
+          "subtitle": "Eletrônico e dance",
+          "color": "#FFD600",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "BMI",
+          "name": "BMI STAGE",
+          "subtitle": "Artistas em ascensão",
+          "color": "#FF8A65",
+          "icon": "radio-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 285000,
+        "daily_capacity": 100000,
+        "edition_capacity": 300000,
+        "media_reach": 1800000,
+        "stage_count": 5,
+        "international_reach": "100+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 285000
+      },
+      "audience_total": 285000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 100000,
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3,
+        "edition_capacity": 300000,
+        "projected_attendance": 285000,
+        "media_reach": 1800000,
+        "international_reach": "100+"
+      },
+      "projected_attendance": 285000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "LOLLAPALOOZA CHICAGO\nMUSIC FESTIVAL",
+        "description": "No universo do Rising Star, o Lollapalooza Chicago ocupa um grande parque urbano com uma programação multigênero. A edição equilibra headliners globais, música alternativa, hip-hop e eletrônica.",
+        "highlights": [
+          {
+            "title": "PARQUE\nURBANO",
+            "icon": "leaf-outline"
+          },
+          {
+            "title": "MÚLTIPLOS\nPALCOS",
+            "icon": "apps-outline"
+          },
+          {
+            "title": "CULTURA\nJOVEM",
+            "icon": "sparkles-outline"
+          },
+          {
+            "title": "LINE-UP\nDIVERSO",
+            "icon": "people-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "lollapalooza-brasil",
+      "name": "Lollapalooza Brasil",
+      "handle": "lollabr",
+      "city": "São Paulo",
+      "market": "Brazil",
+      "country": "Brazil",
+      "tier": 4,
+      "week_window": [
+        12,
+        13
+      ],
+      "capacity": 90000,
+      "guarantee": 160000,
+      "production_cost": 26000,
+      "application_fee": 12000,
+      "energy_cost": 34,
+      "accepts_applications": true,
+      "invite_only": false,
+      "min_stage_index": 3,
+      "application_threshold": 72,
+      "invite_threshold": 82,
+      "genres": [
+        "Pop",
+        "Alternative",
+        "Rock",
+        "Electronic",
+        "Brazilian Pop"
+      ],
+      "identity": {
+        "primary": "#00E676",
+        "secondary": "#FFD600",
+        "accent": "#102018",
+        "mood": "brasil urbano",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Miley_Cyrus_no_palco_do_Lollapalooza_Brasil_2022.jpg?width=1600",
+        "logo_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Lollapalooza_logo.svg?width=900",
+        "image_credit": "Wikimedia Commons",
+        "image_license": "CC BY-SA 4.0",
+        "asset_mode": "local_original_fallback_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "lollapalooza-brasil"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música e Cultura",
+        "duration": "3 dias",
+        "duration_days": 3,
+        "founded_year": 2012,
+        "organizer": "C3 Presents / organização local",
+        "age_range": "Todas as idades",
+        "venue": "Autódromo de Interlagos",
+        "airport": "Aeroporto de Congonhas (CGH)",
+        "airport_distance": "Aproximadamente 16 km do local.",
+        "transport": "Trem, ônibus especiais, táxi e ridesharing.",
+        "address": "Autódromo de Interlagos, São Paulo, Brasil",
+        "climate": {
+          "month": "MARÇO",
+          "temperature": 24,
+          "max": 28,
+          "min": 19,
+          "rain": 35,
+          "wind": 10,
+          "humidity": 68,
+          "condition": "Média histórica: calor com chance de chuva",
+          "icon": "rainy-outline"
+        },
+        "experiences": [
+          {
+            "title": "MÚSICA",
+            "description": "Grandes atrações e cenas brasileiras em programação multigênero.",
+            "icon": "musical-notes-outline",
+            "color": "#00C66B"
+          },
+          {
+            "title": "CIDADE",
+            "description": "Uma experiência urbana conectada ao ritmo de São Paulo.",
+            "icon": "business-outline",
+            "color": "#F4C430"
+          },
+          {
+            "title": "MERCADO",
+            "description": "Exposição estratégica para crescimento no Brasil e América Latina.",
+            "icon": "trending-up-outline",
+            "color": "#FF6D8A"
+          },
+          {
+            "title": "COMUNIDADE",
+            "description": "Público intenso, diverso e participativo durante os três dias.",
+            "icon": "people-outline",
+            "color": "#6BD9FF"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3
+      },
+      "institutional_history": {
+        "summary": "Desde 2012, Lollapalooza Brasil constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 2012,
+        "total_attendance": "1.6M+",
+        "total_artists": "650+",
+        "countries": "45+",
+        "moments": [
+          {
+            "year": 2012,
+            "title": "A PRIMEIRA EDIÇÃO BRASILEIRA",
+            "description": "A marca inicia sua trajetória no mercado brasileiro com proposta multigênero."
+          },
+          {
+            "year": 2014,
+            "title": "NOVA CASA EM SÃO PAULO",
+            "description": "A edição ganha escala e reforça sua identidade urbana."
+          },
+          {
+            "year": 2017,
+            "title": "CONEXÃO INTERNACIONAL",
+            "description": "A programação amplia a ponte entre cenas locais e atrações globais."
+          },
+          {
+            "year": 2022,
+            "title": "RETORNO DE GRANDE IMPACTO",
+            "description": "O festival retoma sua presença com forte resposta do público."
+          },
+          {
+            "year": 2025,
+            "title": "CENAS EM MOVIMENTO",
+            "description": "Novos nomes brasileiros passam a ocupar espaços de maior destaque."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "budweiser",
+          "name": "BUDWEISER STAGE",
+          "subtitle": "Headliners e grandes shows",
+          "color": "#00E676",
+          "icon": "star-outline"
+        },
+        {
+          "id": "samsung",
+          "name": "SAMSUNG STAGE",
+          "subtitle": "Pop, rock e alternativo",
+          "color": "#FFD600",
+          "icon": "musical-notes-outline"
+        },
+        {
+          "id": "perry",
+          "name": "PERRY’S",
+          "subtitle": "Eletrônico e dance",
+          "color": "#7B3CFF",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "gruta",
+          "name": "PALCO GRUTA",
+          "subtitle": "Rap, trap e cenas brasileiras",
+          "color": "#FF6D00",
+          "icon": "mic-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 240000,
+        "daily_capacity": 90000,
+        "edition_capacity": 270000,
+        "media_reach": 900000,
+        "stage_count": 4,
+        "international_reach": "60+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 240000
+      },
+      "audience_total": 240000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 90000,
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3,
+        "edition_capacity": 270000,
+        "projected_attendance": 240000,
+        "media_reach": 900000,
+        "international_reach": "60+"
+      },
+      "projected_attendance": 240000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "LOLLAPALOOZA BRASIL\nMUSIC FESTIVAL",
+        "description": "No universo do Rising Star, o Lollapalooza Brasil conecta grandes atrações internacionais à força do mercado brasileiro. A edição mistura pop, rock, hip-hop, eletrônica e novas cenas em uma experiência urbana de três dias.",
+        "highlights": [
+          {
+            "title": "ENERGIA\nBRASILEIRA",
+            "icon": "flash-outline"
+          },
+          {
+            "title": "MERCADO\nESTRATÉGICO",
+            "icon": "trending-up-outline"
+          },
+          {
+            "title": "NOVAS\nCENAS",
+            "icon": "radio-outline"
+          },
+          {
+            "title": "PÚBLICO\nINTENSO",
+            "icon": "people-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "rock-in-rio",
+      "name": "Rock in Rio",
+      "handle": "rockinrio",
+      "city": "Rio de Janeiro",
+      "market": "Brazil",
+      "country": "Brazil",
+      "tier": 5,
+      "week_window": [
+        37,
+        38
+      ],
+      "capacity": 100000,
+      "guarantee": 280000,
+      "production_cost": 50000,
+      "application_fee": 0,
+      "energy_cost": 42,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 5,
+      "application_threshold": 93,
+      "invite_threshold": 89,
+      "genres": [
+        "Pop",
+        "Rock",
+        "R&B",
+        "Hip-Hop/Rap",
+        "Brazilian Pop"
+      ],
+      "identity": {
+        "primary": "#FF0050",
+        "secondary": "#7B3CFF",
+        "accent": "#FFFFFF",
+        "mood": "palco mundial",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Show_em_Rock_in_Rio.jpg?width=1600",
+        "image_credit": "Wikimedia Commons",
+        "image_license": "temporary dev reference",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "rock-in-rio"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música e Entretenimento",
+        "duration": "7 dias de festival",
+        "duration_days": 7,
+        "founded_year": 1985,
+        "organizer": "Rock World",
+        "age_range": "Todas as idades",
+        "venue": "Cidade do Rock",
+        "airport": "Aeroporto Internacional do Galeão (GIG)",
+        "airport_distance": "Aproximadamente 35 km do local.",
+        "transport": "Metrô, BRT, ônibus especiais, táxi e ridesharing.",
+        "address": "Parque Olímpico, Rio de Janeiro, Brasil",
+        "climate": {
+          "month": "SETEMBRO",
+          "temperature": 25,
+          "max": 29,
+          "min": 20,
+          "rain": 18,
+          "wind": 11,
+          "humidity": 65,
+          "condition": "Média histórica: tempo agradável",
+          "icon": "partly-sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "PALCO MUNDO",
+            "description": "Grandes shows com linguagem de estádio e forte repercussão.",
+            "icon": "mic-outline",
+            "color": "#FF4A5F"
+          },
+          {
+            "title": "CIDADE DO ROCK",
+            "description": "Uma estrutura dedicada a música, entretenimento e circulação de público.",
+            "icon": "business-outline",
+            "color": "#45A7FF"
+          },
+          {
+            "title": "PRODUÇÃO",
+            "description": "Luz, som e cenografia de grande escala valorizam cada apresentação.",
+            "icon": "flash-outline",
+            "color": "#FF8B35"
+          },
+          {
+            "title": "LEGADO",
+            "description": "A edição conecta gerações e amplia a memória cultural do artista.",
+            "icon": "star-outline",
+            "color": "#E75BFF"
+          }
+        ],
+        "schedule_days": 7,
+        "weekend_count": 1,
+        "total_event_days": 7
+      },
+      "institutional_history": {
+        "summary": "Desde 1985, o Rock in Rio transformou grandes shows em acontecimentos culturais de escala monumental.",
+        "founded_year": 1985,
+        "total_attendance": "11M+",
+        "total_artists": "1.500+",
+        "countries": "60+",
+        "moments": [
+          {
+            "year": 1985,
+            "title": "NASCE A CIDADE DO ROCK",
+            "description": "A primeira edição apresentou ao Brasil uma estrutura sem precedentes."
+          },
+          {
+            "year": 1991,
+            "title": "O FESTIVAL VIRA LENDA",
+            "description": "Multidões consolidaram a marca como símbolo de grandes espetáculos."
+          },
+          {
+            "year": 2001,
+            "title": "UM EVENTO GLOBAL",
+            "description": "A programação ampliou gêneros e alcance internacional."
+          },
+          {
+            "year": 2011,
+            "title": "O RETORNO AO RIO",
+            "description": "A Cidade do Rock voltou com infraestrutura moderna."
+          },
+          {
+            "year": 2024,
+            "title": "QUATRO DÉCADAS DE HISTÓRIA",
+            "description": "O legado conectou passado, presente e futuro."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "palco-mundo",
+          "name": "PALCO MUNDO",
+          "subtitle": "Headliners e shows de escala global",
+          "color": "#FF0050",
+          "icon": "globe-outline"
+        },
+        {
+          "id": "sunset",
+          "name": "PALCO SUNSET",
+          "subtitle": "Encontros e atrações especiais",
+          "color": "#7B3CFF",
+          "icon": "sunny-outline"
+        },
+        {
+          "id": "new-dance-order",
+          "name": "NEW DANCE ORDER",
+          "subtitle": "Eletrônico e experiências visuais",
+          "color": "#29B6F6",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "favela-space",
+          "name": "ESPAÇO FAVELA",
+          "subtitle": "Cenas brasileiras e novos talentos",
+          "color": "#FFB300",
+          "icon": "mic-outline"
+        },
+        {
+          "id": "supernova",
+          "name": "SUPERNOVA",
+          "subtitle": "Artistas emergentes e descoberta",
+          "color": "#66BB6A",
+          "icon": "radio-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 650000,
+        "daily_capacity": 100000,
+        "edition_capacity": 700000,
+        "media_reach": 2000000,
+        "stage_count": 5,
+        "international_reach": "100+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 650000
+      },
+      "audience_total": 650000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 100000,
+        "schedule_days": 7,
+        "weekend_count": 1,
+        "total_event_days": 7,
+        "edition_capacity": 700000,
+        "projected_attendance": 650000,
+        "media_reach": 2000000,
+        "international_reach": "100+"
+      },
+      "projected_attendance": 650000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "ROCK IN RIO\nCIDADE DO ROCK",
+        "description": "No universo do Rising Star, o Rock in Rio transforma grandes apresentações em acontecimentos de escala monumental. A Cidade do Rock combina shows de estádio, produção de alto impacto e forte repercussão de mídia.",
+        "highlights": [
+          {
+            "title": "ENERGIA DE\nESTÁDIO",
+            "icon": "flash-outline"
+          },
+          {
+            "title": "PALCO\nMUNDIAL",
+            "icon": "mic-outline"
+          },
+          {
+            "title": "PRODUÇÃO\nMONUMENTAL",
+            "icon": "volume-high-outline"
+          },
+          {
+            "title": "LEGADO\nCULTURAL",
+            "icon": "star-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "glastonbury",
+      "name": "Glastonbury",
+      "handle": "glastonbury",
+      "city": "Pilton",
+      "market": "UK",
+      "country": "United Kingdom",
+      "tier": 5,
+      "week_window": [
+        25,
+        26
+      ],
+      "capacity": 210000,
+      "guarantee": 260000,
+      "production_cost": 52000,
+      "application_fee": 0,
+      "energy_cost": 43,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 5,
+      "application_threshold": 93,
+      "invite_threshold": 90,
+      "genres": [
+        "Pop",
+        "Rock",
+        "Alternative",
+        "R&B",
+        "Electronic"
+      ],
+      "identity": {
+        "primary": "#7BC96F",
+        "secondary": "#F4D35E",
+        "accent": "#0D1B1E",
+        "mood": "campo lendário",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_pyramid_stage_during_Glastonbury_Festival_2019_02.jpg?width=1600",
+        "image_credit": "Rodw / Wikimedia Commons",
+        "image_license": "CC BY-SA 4.0",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "glastonbury"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música e Artes Cênicas",
+        "duration": "5 dias",
+        "duration_days": 5,
+        "founded_year": 1970,
+        "organizer": "Glastonbury Festivals",
+        "age_range": "Todas as idades",
+        "venue": "Worthy Farm",
+        "airport": "Bristol Airport (BRS)",
+        "airport_distance": "Aproximadamente 40 km do local.",
+        "transport": "Ônibus oficiais, trem, shuttle e camping integrado.",
+        "address": "Pilton, Somerset, Reino Unido",
+        "climate": {
+          "month": "JUNHO",
+          "temperature": 18,
+          "max": 22,
+          "min": 11,
+          "rain": 42,
+          "wind": 16,
+          "humidity": 69,
+          "condition": "Média histórica: nuvens e aberturas",
+          "icon": "cloud-outline"
+        },
+        "experiences": [
+          {
+            "title": "MÚSICA",
+            "description": "Programação ampla que cruza gerações, gêneros e estágios de carreira.",
+            "icon": "musical-notes-outline",
+            "color": "#72D66A"
+          },
+          {
+            "title": "CAMPOS",
+            "description": "Palcos, tendas e arte ocupam diferentes áreas de Worthy Farm.",
+            "icon": "leaf-outline",
+            "color": "#B9D66A"
+          },
+          {
+            "title": "COMUNIDADE",
+            "description": "A experiência valoriza convivência, espontaneidade e identidade coletiva.",
+            "icon": "heart-outline",
+            "color": "#E5C255"
+          },
+          {
+            "title": "MOMENTO CULTURAL",
+            "description": "Uma grande apresentação pode se tornar memória duradoura do mundo.",
+            "icon": "time-outline",
+            "color": "#E75BFF"
+          }
+        ],
+        "schedule_days": 5,
+        "weekend_count": 1,
+        "total_event_days": 5
+      },
+      "institutional_history": {
+        "summary": "Desde 1970, Glastonbury constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 1970,
+        "total_attendance": "4.0M+",
+        "total_artists": "2.500+",
+        "countries": "70+",
+        "moments": [
+          {
+            "year": 1970,
+            "title": "A PRIMEIRA REUNIÃO",
+            "description": "Música e comunidade dão início à trajetória nos campos britânicos."
+          },
+          {
+            "year": 1981,
+            "title": "A PIRÂMIDE COMO SÍMBOLO",
+            "description": "O palco principal fortalece a identidade visual da edição."
+          },
+          {
+            "year": 1997,
+            "title": "UM TESTE DE RESILIÊNCIA",
+            "description": "Condições difíceis reforçam a cultura coletiva do festival."
+          },
+          {
+            "year": 2011,
+            "title": "MOMENTOS GLOBAIS",
+            "description": "Grandes apresentações ampliam a repercussão internacional."
+          },
+          {
+            "year": 2024,
+            "title": "LEGADO E NOVAS VOZES",
+            "description": "Tradição e renovação dividem espaço na mesma edição."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "pyramid",
+          "name": "PYRAMID STAGE",
+          "subtitle": "Headliners e apresentações históricas",
+          "color": "#7BC96F",
+          "icon": "triangle-outline"
+        },
+        {
+          "id": "other",
+          "name": "OTHER STAGE",
+          "subtitle": "Grandes atrações alternativas",
+          "color": "#4CC9F0",
+          "icon": "musical-notes-outline"
+        },
+        {
+          "id": "west-holts",
+          "name": "WEST HOLTS",
+          "subtitle": "Soul, jazz e música global",
+          "color": "#F4D35E",
+          "icon": "earth-outline"
+        },
+        {
+          "id": "woodsies",
+          "name": "WOODSIES",
+          "subtitle": "Indie e novas cenas",
+          "color": "#A78BFA",
+          "icon": "leaf-outline"
+        },
+        {
+          "id": "park",
+          "name": "THE PARK",
+          "subtitle": "Descobertas e experiências criativas",
+          "color": "#FF6B9E",
+          "icon": "sparkles-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 900000,
+        "daily_capacity": 210000,
+        "edition_capacity": 1050000,
+        "media_reach": 1500000,
+        "stage_count": 5,
+        "international_reach": "100+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 900000
+      },
+      "audience_total": 900000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 210000,
+        "schedule_days": 5,
+        "weekend_count": 1,
+        "total_event_days": 5,
+        "edition_capacity": 1050000,
+        "projected_attendance": 900000,
+        "media_reach": 1500000,
+        "international_reach": "100+"
+      },
+      "projected_attendance": 900000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "GLASTONBURY\nFESTIVAL",
+        "description": "No universo do Rising Star, Glastonbury reúne música, artes cênicas e tradição nos campos britânicos. A edição valoriza repertório, presença de palco e a capacidade de criar um momento cultural memorável.",
+        "highlights": [
+          {
+            "title": "CAMPOS\nLENDÁRIOS",
+            "icon": "leaf-outline"
+          },
+          {
+            "title": "PYRAMID\nSTAGE",
+            "icon": "triangle-outline"
+          },
+          {
+            "title": "CULTURA\nCOLETIVA",
+            "icon": "heart-outline"
+          },
+          {
+            "title": "LEGADO\nGERACIONAL",
+            "icon": "time-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "primavera-sound",
+      "name": "Primavera Sound",
+      "handle": "primaverasound",
+      "city": "Barcelona",
+      "market": "Europe",
+      "country": "Spain",
+      "tier": 4,
+      "week_window": [
+        22,
+        23
+      ],
+      "capacity": 75000,
+      "guarantee": 180000,
+      "production_cost": 30000,
+      "application_fee": 15000,
+      "energy_cost": 34,
+      "accepts_applications": true,
+      "invite_only": false,
+      "min_stage_index": 3,
+      "application_threshold": 70,
+      "invite_threshold": 81,
+      "genres": [
+        "Alternative",
+        "Pop",
+        "Electronic",
+        "R&B",
+        "Indie"
+      ],
+      "identity": {
+        "primary": "#F72585",
+        "secondary": "#4CC9F0",
+        "accent": "#111111",
+        "mood": "editorial alternativo",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Patti_Smith_performing_at_Primavera_Sound_Festival%2C_Parc_del_F%C3%B2rum%2C_Barcelona.jpg?width=1600",
+        "image_credit": "Michael Morel / Wikimedia Commons",
+        "image_license": "CC BY 2.0",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "primavera-sound"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música Alternativa",
+        "duration": "3 dias principais",
+        "duration_days": 3,
+        "founded_year": 2001,
+        "organizer": "Primavera Sound",
+        "age_range": "Todas as idades",
+        "venue": "Parc del Fòrum",
+        "airport": "Barcelona–El Prat Airport (BCN)",
+        "airport_distance": "Aproximadamente 22 km do local.",
+        "transport": "Metrô, tram, ônibus noturno, táxi e ridesharing.",
+        "address": "Parc del Fòrum, Barcelona, Espanha",
+        "climate": {
+          "month": "JUNHO",
+          "temperature": 23,
+          "max": 28,
+          "min": 18,
+          "rain": 12,
+          "wind": 13,
+          "humidity": 56,
+          "condition": "Média histórica: céu aberto",
+          "icon": "sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "CURADORIA",
+            "description": "Seleção de artistas influentes, descobertas e propostas autorais.",
+            "icon": "albums-outline",
+            "color": "#F08FCF"
+          },
+          {
+            "title": "CIDADE",
+            "description": "Barcelona amplia a atmosfera cosmopolita da edição.",
+            "icon": "business-outline",
+            "color": "#7FCBFF"
+          },
+          {
+            "title": "VANGUARDA",
+            "description": "Novas sonoridades recebem espaço ao lado de nomes consolidados.",
+            "icon": "sparkles-outline",
+            "color": "#D69BFF"
+          },
+          {
+            "title": "CREDIBILIDADE",
+            "description": "Boa performance fortalece reputação editorial e mercados alternativos.",
+            "icon": "star-outline",
+            "color": "#E75BFF"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3
+      },
+      "institutional_history": {
+        "summary": "Desde 2001, Primavera Sound constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 2001,
+        "total_attendance": "2.0M+",
+        "total_artists": "1.200+",
+        "countries": "55+",
+        "moments": [
+          {
+            "year": 2001,
+            "title": "A PRIMEIRA CURADORIA",
+            "description": "A edição nasce com foco em música alternativa e identidade editorial."
+          },
+          {
+            "year": 2005,
+            "title": "EXPANSÃO DE PALCOS",
+            "description": "A programação cresce sem abandonar a proposta de descoberta."
+          },
+          {
+            "year": 2010,
+            "title": "VITRINE INTERNACIONAL",
+            "description": "A marca amplia sua relevância entre artistas e públicos globais."
+          },
+          {
+            "year": 2016,
+            "title": "DIVERSIDADE EM FOCO",
+            "description": "Novas cenas e linguagens ganham maior presença na curadoria."
+          },
+          {
+            "year": 2024,
+            "title": "EDITORIAL EM MOVIMENTO",
+            "description": "Artistas consolidados e emergentes compartilham o centro da conversa musical."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "estella-damm",
+          "name": "ESTRELLA DAMM",
+          "subtitle": "Headliners e grandes atrações",
+          "color": "#F72585",
+          "icon": "star-outline"
+        },
+        {
+          "id": "santander",
+          "name": "SANTANDER",
+          "subtitle": "Pop, indie e vanguarda",
+          "color": "#4CC9F0",
+          "icon": "albums-outline"
+        },
+        {
+          "id": "cupra",
+          "name": "CUPRA",
+          "subtitle": "Eletrônico e cultura de pista",
+          "color": "#7B3CFF",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "auditori",
+          "name": "AUDITORI",
+          "subtitle": "Shows especiais e intimistas",
+          "color": "#F4A261",
+          "icon": "musical-notes-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 205000,
+        "daily_capacity": 75000,
+        "edition_capacity": 225000,
+        "media_reach": 650000,
+        "stage_count": 4,
+        "international_reach": "70+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 205000
+      },
+      "audience_total": 205000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 75000,
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3,
+        "edition_capacity": 225000,
+        "projected_attendance": 205000,
+        "media_reach": 650000,
+        "international_reach": "70+"
+      },
+      "projected_attendance": 205000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "PRIMAVERA SOUND\nBARCELONA",
+        "description": "No universo do Rising Star, o Primavera Sound funciona como uma vitrine editorial de alta credibilidade. A edição destaca curadoria, diversidade musical, propostas de vanguarda e descobertas com potencial internacional.",
+        "highlights": [
+          {
+            "title": "CURADORIA\nEDITORIAL",
+            "icon": "albums-outline"
+          },
+          {
+            "title": "VANGUARDA\nMUSICAL",
+            "icon": "musical-notes-outline"
+          },
+          {
+            "title": "CENAS\nEMERGENTES",
+            "icon": "radio-outline"
+          },
+          {
+            "title": "AMBIENTE\nMEDITERRÂNEO",
+            "icon": "water-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "rolling-loud",
+      "name": "Rolling Loud",
+      "handle": "rollingloud",
+      "city": "Miami",
+      "market": "USA",
+      "country": "United States",
+      "tier": 4,
+      "week_window": [
+        28,
+        29
+      ],
+      "capacity": 75000,
+      "guarantee": 190000,
+      "production_cost": 33000,
+      "application_fee": 18000,
+      "energy_cost": 35,
+      "accepts_applications": true,
+      "invite_only": false,
+      "min_stage_index": 3,
+      "application_threshold": 74,
+      "invite_threshold": 83,
+      "genres": [
+        "Hip-Hop/Rap",
+        "Trap",
+        "R&B",
+        "Latin Urban"
+      ],
+      "identity": {
+        "primary": "#FF3300",
+        "secondary": "#09070F",
+        "accent": "#FFFFFF",
+        "mood": "rap mainstage",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mikey_McFly_and_Lil_Yachty.jpg?width=1600",
+        "image_credit": "WriteonNisha / Wikimedia Commons",
+        "image_license": "CC BY-SA 4.0",
+        "asset_mode": "local_original_fallback_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "rolling-loud"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Hip-Hop",
+        "duration": "3 dias",
+        "duration_days": 3,
+        "founded_year": 2015,
+        "organizer": "Rolling Loud",
+        "age_range": "16 anos ou mais",
+        "venue": "Miami Festival Grounds",
+        "airport": "Miami International Airport (MIA)",
+        "airport_distance": "Aproximadamente 25 km do local.",
+        "transport": "Shuttles, táxi, ridesharing e estacionamento.",
+        "address": "Miami, Florida, Estados Unidos",
+        "climate": {
+          "month": "JULHO",
+          "temperature": 29,
+          "max": 33,
+          "min": 25,
+          "rain": 45,
+          "wind": 13,
+          "humidity": 74,
+          "condition": "Média histórica: quente e úmido",
+          "icon": "partly-sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "HIP-HOP",
+            "description": "Rap, trap e vertentes urbanas ocupam o centro da programação.",
+            "icon": "mic-outline",
+            "color": "#FF3A25"
+          },
+          {
+            "title": "CULTURA DE RUA",
+            "description": "Moda, linguagem visual e comunidade reforçam a identidade da edição.",
+            "icon": "business-outline",
+            "color": "#D9D9D9"
+          },
+          {
+            "title": "ENERGIA",
+            "description": "Shows intensos valorizam presença de palco, repertório e momentum.",
+            "icon": "flame-outline",
+            "color": "#FF8A3D"
+          },
+          {
+            "title": "FANBASE",
+            "description": "A resposta direta do público influencia repercussão e memória.",
+            "icon": "people-outline",
+            "color": "#C35BFF"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3
+      },
+      "institutional_history": {
+        "summary": "Desde 2015, Rolling Loud constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 2015,
+        "total_attendance": "1.4M+",
+        "total_artists": "800+",
+        "countries": "35+",
+        "moments": [
+          {
+            "year": 2015,
+            "title": "A PRIMEIRA EDIÇÃO",
+            "description": "O festival nasce com foco integral em hip-hop e cultura urbana."
+          },
+          {
+            "year": 2017,
+            "title": "ESCALA NACIONAL",
+            "description": "A marca cresce e amplia sua presença no calendário do rap."
+          },
+          {
+            "year": 2019,
+            "title": "PLATAFORMA GLOBAL",
+            "description": "Artistas de diferentes mercados passam a ocupar o mesmo line-up."
+          },
+          {
+            "year": 2022,
+            "title": "NOVA GERAÇÃO DO TRAP",
+            "description": "Novos nomes ganham slots de maior visibilidade e influência."
+          },
+          {
+            "year": 2025,
+            "title": "CULTURA EM TEMPO REAL",
+            "description": "Momentum, fanbase e repercussão digital definem a identidade da edição."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "ciroc",
+          "name": "CIROC STAGE",
+          "subtitle": "Headliners do rap mundial",
+          "color": "#FF3300",
+          "icon": "flame-outline"
+        },
+        {
+          "id": "gopuff",
+          "name": "GOPUFF STAGE",
+          "subtitle": "Trap, drill e novas estrelas",
+          "color": "#FFFFFF",
+          "icon": "mic-outline"
+        },
+        {
+          "id": "snipes",
+          "name": "SNIPES STAGE",
+          "subtitle": "Artistas urbanos em ascensão",
+          "color": "#9C27B0",
+          "icon": "radio-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 195000,
+        "daily_capacity": 75000,
+        "edition_capacity": 225000,
+        "media_reach": 500000,
+        "stage_count": 3,
+        "international_reach": "50+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 195000
+      },
+      "audience_total": 195000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 75000,
+        "schedule_days": 3,
+        "weekend_count": 1,
+        "total_event_days": 3,
+        "edition_capacity": 225000,
+        "projected_attendance": 195000,
+        "media_reach": 500000,
+        "international_reach": "50+"
+      },
+      "projected_attendance": 195000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "ROLLING LOUD\nHIP-HOP FESTIVAL",
+        "description": "No universo do Rising Star, o Rolling Loud é uma plataforma central para rap, trap e cultura urbana. A edição recompensa força de catálogo, momentum atual, presença de palco e conexão direta com o público.",
+        "highlights": [
+          {
+            "title": "RAP E\nTRAP",
+            "icon": "mic-outline"
+          },
+          {
+            "title": "CULTURA\nURBANA",
+            "icon": "business-outline"
+          },
+          {
+            "title": "MOMENTUM\nATUAL",
+            "icon": "flame-outline"
+          },
+          {
+            "title": "PÚBLICO\nENGAJADO",
+            "icon": "people-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "summer-sonic",
+      "name": "Summer Sonic",
+      "handle": "summersonic",
+      "city": "Tokyo",
+      "market": "Japan",
+      "country": "Japan",
+      "tier": 4,
+      "week_window": [
+        33,
+        34
+      ],
+      "capacity": 60000,
+      "guarantee": 170000,
+      "production_cost": 28000,
+      "application_fee": 15000,
+      "energy_cost": 34,
+      "accepts_applications": true,
+      "invite_only": false,
+      "min_stage_index": 3,
+      "application_threshold": 70,
+      "invite_threshold": 81,
+      "genres": [
+        "Pop",
+        "K-Pop",
+        "J-Pop",
+        "Rock",
+        "Electronic"
+      ],
+      "identity": {
+        "primary": "#00E5FF",
+        "secondary": "#FFB400",
+        "accent": "#06111F",
+        "mood": "asian summer",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Marine_Stage_at_Summer_Sonic_Festival.jpg?width=1600",
+        "image_credit": "LuxTonnerre / Wikimedia Commons",
+        "image_license": "CC BY 2.0",
+        "asset_mode": "local_original_fallback_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "summer-sonic"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música Internacional",
+        "duration": "2 dias",
+        "duration_days": 2,
+        "founded_year": 2000,
+        "organizer": "Creativeman Productions",
+        "age_range": "Todas as idades",
+        "venue": "Makuhari / Tokyo area",
+        "airport": "Narita International Airport (NRT)",
+        "airport_distance": "Conexão por trem e shuttle até a área do festival.",
+        "transport": "Trem, metrô, ônibus e shuttles oficiais.",
+        "address": "Chiba / Tokyo, Japão",
+        "climate": {
+          "month": "AGOSTO",
+          "temperature": 29,
+          "max": 33,
+          "min": 25,
+          "rain": 30,
+          "wind": 11,
+          "humidity": 72,
+          "condition": "Média histórica: verão quente",
+          "icon": "sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "CONEXÃO ASIÁTICA",
+            "description": "A edição funciona como ponte para mercados do Japão e da Ásia.",
+            "icon": "globe-outline",
+            "color": "#00D6F2"
+          },
+          {
+            "title": "DOIS DIAS",
+            "description": "Programação compacta exige precisão de horários e produção.",
+            "icon": "time-outline",
+            "color": "#FFB52E"
+          },
+          {
+            "title": "MISTURA GLOBAL",
+            "description": "Pop, rock e eletrônico dividem espaço com atrações internacionais.",
+            "icon": "musical-notes-outline",
+            "color": "#F4FCFF"
+          },
+          {
+            "title": "CIDADE E VERÃO",
+            "description": "Ambiente urbano e temporada de verão moldam a experiência.",
+            "icon": "sunny-outline",
+            "color": "#FF6D8A"
+          }
+        ],
+        "schedule_days": 2,
+        "weekend_count": 1,
+        "total_event_days": 2
+      },
+      "institutional_history": {
+        "summary": "Desde 2000, Summer Sonic constrói uma trajetória de grandes apresentações, públicos internacionais e evolução cultural.",
+        "founded_year": 2000,
+        "total_attendance": "2.2M+",
+        "total_artists": "1.400+",
+        "countries": "40+",
+        "moments": [
+          {
+            "year": 2000,
+            "title": "A PRIMEIRA EDIÇÃO",
+            "description": "O festival inicia sua proposta de conectar atrações japonesas e internacionais."
+          },
+          {
+            "year": 2005,
+            "title": "PONTE ENTRE MERCADOS",
+            "description": "A edição reforça sua função estratégica dentro da rota asiática."
+          },
+          {
+            "year": 2010,
+            "title": "DUAS CIDADES, UMA EXPERIÊNCIA",
+            "description": "A operação paralela amplia alcance e complexidade de produção."
+          },
+          {
+            "year": 2018,
+            "title": "POP GLOBAL E NOVAS CENAS",
+            "description": "A programação equilibra nomes de escala mundial e descobertas regionais."
+          },
+          {
+            "year": 2024,
+            "title": "NOVA ONDA ASIÁTICA",
+            "description": "Artistas da região ganham maior protagonismo no line-up."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "marine",
+          "name": "MARINE STAGE",
+          "subtitle": "Headliners e grandes atrações",
+          "color": "#00B8D4",
+          "icon": "star-outline"
+        },
+        {
+          "id": "mountain",
+          "name": "MOUNTAIN STAGE",
+          "subtitle": "Rock, pop e alternativo",
+          "color": "#FF7043",
+          "icon": "triangle-outline"
+        },
+        {
+          "id": "sonic",
+          "name": "SONIC STAGE",
+          "subtitle": "Eletrônico e sons de vanguarda",
+          "color": "#7C4DFF",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "beach",
+          "name": "BEACH STAGE",
+          "subtitle": "Shows especiais de verão",
+          "color": "#FFD54F",
+          "icon": "sunny-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 110000,
+        "daily_capacity": 60000,
+        "edition_capacity": 120000,
+        "media_reach": 450000,
+        "stage_count": 4,
+        "international_reach": "45+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 110000
+      },
+      "audience_total": 110000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 60000,
+        "schedule_days": 2,
+        "weekend_count": 1,
+        "total_event_days": 2,
+        "edition_capacity": 120000,
+        "projected_attendance": 110000,
+        "media_reach": 450000,
+        "international_reach": "45+"
+      },
+      "projected_attendance": 110000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "SUMMER SONIC\nJAPAN",
+        "description": "No universo do Rising Star, o Summer Sonic conecta mercados asiáticos e internacionais em uma edição compacta de alta produção. O festival mistura pop, rock, eletrônica e atrações globais em dois dias intensos.",
+        "highlights": [
+          {
+            "title": "PONTE COM\nA ÁSIA",
+            "icon": "globe-outline"
+          },
+          {
+            "title": "PRODUÇÃO\nPRECISA",
+            "icon": "pulse-outline"
+          },
+          {
+            "title": "LINE-UP\nGLOBAL",
+            "icon": "people-outline"
+          },
+          {
+            "title": "VERÃO\nURBANO",
+            "icon": "sunny-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "tomorrowland",
+      "name": "Tomorrowland",
+      "handle": "tomorrowland",
+      "city": "Boom",
+      "market": "Europe",
+      "country": "Belgium",
+      "tier": 5,
+      "week_window": [
+        29,
+        30
+      ],
+      "capacity": 200000,
+      "guarantee": 270000,
+      "production_cost": 48000,
+      "application_fee": 0,
+      "energy_cost": 40,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 4,
+      "application_threshold": 91,
+      "invite_threshold": 87,
+      "genres": [
+        "Electronic",
+        "Dance",
+        "Pop",
+        "House"
+      ],
+      "identity": {
+        "primary": "#7B3CFF",
+        "secondary": "#00E5FF",
+        "accent": "#F8E16C",
+        "mood": "fantasia eletrônica",
+        "hero_url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Tomorrowland_2018_Mainstage.jpg?width=1600",
+        "image_credit": "Semirben12 / Wikimedia Commons",
+        "image_license": "CC BY-SA 4.0",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "tomorrowland"
+      },
+      "institutional_info": {
+        "event_type": "Festival de Música Eletrônica",
+        "duration": "2 finais de semana · 3 dias cada",
+        "duration_days": 3,
+        "founded_year": 2005,
+        "organizer": "Tomorrowland",
+        "age_range": "18 anos ou mais",
+        "venue": "De Schorre",
+        "airport": "Brussels Airport (BRU)",
+        "airport_distance": "Aproximadamente 30 km do local.",
+        "transport": "Global Journey, ônibus oficiais, trem e transfers dedicados.",
+        "address": "Schommelei, Boom, Bélgica",
+        "climate": {
+          "month": "JULHO",
+          "temperature": 22,
+          "max": 27,
+          "min": 15,
+          "rain": 28,
+          "wind": 12,
+          "humidity": 58,
+          "condition": "Média histórica: parcialmente nublado",
+          "icon": "partly-sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "MÚSICA ELETRÔNICA",
+            "description": "DJs e projetos eletrônicos ocupam reinos sonoros distintos.",
+            "icon": "musical-notes-outline",
+            "color": "#A85CFF"
+          },
+          {
+            "title": "CENOGRAFIA",
+            "description": "Cada palco possui identidade visual e narrativa próprias.",
+            "icon": "color-wand-outline",
+            "color": "#D6A53D"
+          },
+          {
+            "title": "IMERSÃO",
+            "description": "Luz, efeitos e storytelling transformam a edição em um universo.",
+            "icon": "sparkles-outline",
+            "color": "#55D8FF"
+          },
+          {
+            "title": "COMUNIDADE GLOBAL",
+            "description": "Públicos de vários mercados compartilham a mesma celebração.",
+            "icon": "people-outline",
+            "color": "#E75BFF"
+          }
+        ],
+        "schedule_days": 3,
+        "weekend_count": 2,
+        "total_event_days": 6
+      },
+      "institutional_history": {
+        "summary": "Desde 2005, o Tomorrowland construiu um universo próprio de música, fantasia e produção monumental.",
+        "founded_year": 2005,
+        "total_attendance": "4.2M+",
+        "total_artists": "1.100+",
+        "countries": "200+",
+        "moments": [
+          {
+            "year": 2005,
+            "title": "O PRIMEIRO CAPÍTULO",
+            "description": "A primeira edição apresentou a ideia de um reino musical eletrônico."
+          },
+          {
+            "year": 2011,
+            "title": "EXPANSÃO INTERNACIONAL",
+            "description": "O festival passou a receber visitantes de dezenas de países."
+          },
+          {
+            "year": 2014,
+            "title": "UMA DÉCADA DE MAGIA",
+            "description": "A celebração elevou a cenografia e a escala do evento."
+          },
+          {
+            "year": 2019,
+            "title": "O REINO GLOBAL",
+            "description": "Narrativa visual e grandes headliners consolidaram a marca."
+          },
+          {
+            "year": 2023,
+            "title": "NOVA ERA DE IMERSÃO",
+            "description": "Tecnologia e storytelling ampliaram a experiência."
+          }
+        ],
+        "data_note": "Conteúdo institucional do universo do jogo; não altera os cálculos da edição atual.",
+        "content_source": "festival_brand_catalog"
+      },
+      "stages": [
+        {
+          "id": "mainstage",
+          "name": "MAINSTAGE",
+          "subtitle": "Grandes estrelas eletrônicas",
+          "color": "#C4A45A",
+          "icon": "sparkles-outline"
+        },
+        {
+          "id": "freedom",
+          "name": "FREEDOM",
+          "subtitle": "House e performances imersivas",
+          "color": "#675CFF",
+          "icon": "prism-outline"
+        },
+        {
+          "id": "core",
+          "name": "CORE",
+          "subtitle": "Deep e melodic house",
+          "color": "#34D399",
+          "icon": "leaf-outline"
+        },
+        {
+          "id": "atmosphere",
+          "name": "ATMOSPHERE",
+          "subtitle": "Techno e underground",
+          "color": "#3BA7FF",
+          "icon": "pulse-outline"
+        },
+        {
+          "id": "library",
+          "name": "THE LIBRARY",
+          "subtitle": "Clássicos e descobertas",
+          "color": "#E85DFF",
+          "icon": "book-outline"
+        }
+      ],
+      "overview_metrics": {
+        "projected_attendance": 1050000,
+        "daily_capacity": 200000,
+        "edition_capacity": 1200000,
+        "media_reach": 2500000,
+        "stage_count": 5,
+        "international_reach": "200+",
+        "reach_label": "PÚBLICO PROJETADO",
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "edition_reach": 1050000
+      },
+      "audience_total": 1050000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.1-canonical-festival-audience-truth-v1",
+        "daily_capacity": 200000,
+        "schedule_days": 3,
+        "weekend_count": 2,
+        "total_event_days": 6,
+        "edition_capacity": 1200000,
+        "projected_attendance": 1050000,
+        "media_reach": 2500000,
+        "international_reach": "200+"
+      },
+      "projected_attendance": 1050000,
+      "presentation": {
+        "version": "3.0D5.2B-canonical-festival-content-v1",
+        "subtitle": "TOMORROWLAND\nELECTRONIC MUSIC FESTIVAL",
+        "description": "No universo do Rising Star, Tomorrowland transforma música eletrônica em uma experiência narrativa de grande escala. Palcos temáticos, luz, cenografia e comunidade internacional definem cada edição.",
+        "highlights": [
+          {
+            "title": "REINO\nFANTÁSTICO",
+            "icon": "sparkles-outline"
+          },
+          {
+            "title": "PALCOS\nTEMÁTICOS",
+            "icon": "color-wand-outline"
+          },
+          {
+            "title": "COMUNIDADE\nMUNDIAL",
+            "icon": "globe-outline"
+          },
+          {
+            "title": "IMERSÃO\nTOTAL",
+            "icon": "eye-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "MÍDIA INSTITUCIONAL INDISPONÍVEL",
+          "unavailable_reason": "Nenhum vídeo oficial foi licenciado ou empacotado para esta edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "monument-music-festival",
+      "name": "Monumentum Music Festival",
+      "handle": "monumentumfestival",
+      "city": "Rio de Janeiro",
+      "market": "Brazil",
+      "country": "Brazil",
+      "tier": 5,
+      "week_window": [
+        38,
+        40
+      ],
+      "capacity": 180000,
+      "guarantee": 500000,
+      "production_cost": 50000,
+      "application_fee": 0,
+      "energy_cost": 45,
+      "accepts_applications": false,
+      "invite_only": true,
+      "min_stage_index": 4,
+      "application_threshold": 100,
+      "invite_threshold": 86,
+      "genres": [
+        "Pop",
+        "R&B",
+        "Hip-Hop/Rap",
+        "Alternative",
+        "Electronic",
+        "Rock",
+        "Latin",
+        "Afrobeats"
+      ],
+      "canonical_event": true,
+      "special_event_type": "monumentum",
+      "cadence_years": 4,
+      "planning_years": 3,
+      "first_edition_year": 2028,
+      "awards_every_editions": 2,
+      "global_broadcast": true,
+      "lineup_counts_normal": {
+        "headliner": 5,
+        "subheadliner": 5,
+        "featured": 8,
+        "discovery": 6
+      },
+      "lineup_counts_awards": {
+        "vanguard": 1,
+        "headliner": 2,
+        "subheadliner": 2,
+        "featured": 4,
+        "discovery": 3
+      },
+      "host_rotation": [
+        {
+          "city": "Rio de Janeiro",
+          "country": "Brazil",
+          "market": "Brazil",
+          "venue": "Monumentum City · Costa Atlântica",
+          "airport": "RIO / GIG",
+          "climate_month": "SETEMBRO"
+        },
+        {
+          "city": "Yokohama",
+          "country": "Japan",
+          "market": "Japan",
+          "venue": "Monumentum City · Bay District",
+          "airport": "Tokyo Haneda (HND)",
+          "climate_month": "OUTUBRO"
+        },
+        {
+          "city": "Cape Town",
+          "country": "South Africa",
+          "market": "South Africa",
+          "venue": "Monumentum City · Table Bay",
+          "airport": "Cape Town International (CPT)",
+          "climate_month": "MARÇO"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "market": "Europe",
+          "venue": "Monumentum City · Mediterranean Grounds",
+          "airport": "Barcelona–El Prat (BCN)",
+          "climate_month": "JUNHO"
+        },
+        {
+          "city": "Sydney",
+          "country": "Australia",
+          "market": "Australia",
+          "venue": "Monumentum City · Harbour Plains",
+          "airport": "Sydney Kingsford Smith (SYD)",
+          "climate_month": "NOVEMBRO"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "market": "Canada",
+          "venue": "Monumentum City · Lakeshore Grounds",
+          "airport": "Toronto Pearson (YYZ)",
+          "climate_month": "AGOSTO"
+        }
+      ],
+      "identity": {
+        "primary": "#5B5CFF",
+        "secondary": "#F45A84",
+        "accent": "#FFD166",
+        "mood": "legendary global celebration",
+        "asset_mode": "local_illustrated_hero",
+        "local_asset_ready": true,
+        "local_hero_key": "monumentum-music-festival"
+      },
+      "stages": [
+        {
+          "id": "monumentum-axis",
+          "name": "MONUMENTUM AXIS",
+          "subtitle": "Cerimônias, headliners e transmissões globais",
+          "color": "#FFD166",
+          "icon": "star-outline"
+        },
+        {
+          "id": "world-stage",
+          "name": "WORLD STAGE",
+          "subtitle": "Grandes artistas e encontros globais",
+          "color": "#5B5CFF",
+          "icon": "globe-outline"
+        },
+        {
+          "id": "horizon-stage",
+          "name": "HORIZON STAGE",
+          "subtitle": "Novas forças internacionais",
+          "color": "#35D6C6",
+          "icon": "sparkles-outline"
+        },
+        {
+          "id": "culture-stage",
+          "name": "CULTURE STAGE",
+          "subtitle": "Cenas e identidades do país-sede",
+          "color": "#F45A84",
+          "icon": "people-outline"
+        },
+        {
+          "id": "discovery-stage",
+          "name": "DISCOVERY STAGE",
+          "subtitle": "Artistas em ascensão selecionados pela curadoria",
+          "color": "#FF9B50",
+          "icon": "radio-outline"
+        }
+      ],
+      "institutional_info": {
+        "event_type": "Festival musical global quadrienal",
+        "duration": "5 dias de festival",
+        "duration_days": 5,
+        "founded_year": 2028,
+        "organizer": "Monumentum Global Foundation",
+        "age_range": "Todas as idades",
+        "venue": "Monumentum City",
+        "airport": "Aeroporto internacional da sede",
+        "airport_distance": "Operação dedicada de transporte durante a semana do evento.",
+        "transport": "Linhas especiais, shuttles, trens, corredores técnicos e mobilidade interna.",
+        "address": "País-sede rotativo",
+        "climate": {
+          "month": "SETEMBRO",
+          "temperature": 24,
+          "max": 29,
+          "min": 18,
+          "rain": 28,
+          "wind": 15,
+          "humidity": 62,
+          "condition": "Média histórica variável conforme a sede atual",
+          "icon": "partly-sunny-outline"
+        },
+        "experiences": [
+          {
+            "title": "MONUMENTUM AXIS",
+            "description": "O palco mais prestigiado da música ao vivo.",
+            "icon": "star-outline",
+            "color": "#FFD166"
+          },
+          {
+            "title": "CIDADE TEMPORÁRIA",
+            "description": "Infraestrutura internacional construída durante três anos.",
+            "icon": "business-outline",
+            "color": "#5B5CFF"
+          },
+          {
+            "title": "TRANSMISSÃO GLOBAL",
+            "description": "Cada noite principal é acompanhada mundialmente.",
+            "icon": "globe-outline",
+            "color": "#35D6C6"
+          },
+          {
+            "title": "ENCONTRO DE CULTURAS",
+            "description": "A sede muda a cada edição sem perder a identidade canônica.",
+            "icon": "people-outline",
+            "color": "#F45A84"
+          }
+        ],
+        "schedule_days": 5,
+        "weekend_count": 1,
+        "total_event_days": 5
+      },
+      "institutional_history": {
+        "summary": "O Monumentum acontece a cada quatro anos em uma sede diferente e representa a conquista mais difícil da música ao vivo.",
+        "founded_year": 2028,
+        "total_attendance": "CANÔNICO",
+        "total_artists": "SELEÇÃO LIMITADA",
+        "countries": "SEDE ROTATIVA",
+        "moments": [
+          {
+            "year": 2028,
+            "title": "A PRIMEIRA CIDADE",
+            "description": "A edição inaugural apresentou ao mundo a arquitetura canônica do Monumentum Axis."
+          },
+          {
+            "year": 2032,
+            "title": "A ERA DO VANGUARD",
+            "description": "A segunda edição integrou o primeiro Monumentum Awards e o Vanguard Show."
+          }
+        ],
+        "content_source": "festival_brand_catalog"
+      },
+      "overview_metrics": {
+        "projected_attendance": 820000,
+        "daily_capacity": 180000,
+        "edition_capacity": 900000,
+        "edition_reach": 820000,
+        "international_reach": "GLOBAL",
+        "stage_count": 5,
+        "truth_model": "3.0D5.1-canonical-festival-audience-truth-v1"
+      },
+      "festival_scale": "canonical-global",
+      "reach_scope": "GLOBAL",
+      "prestige_label": "ÁPICE DA MÚSICA AO VIVO",
+      "discovery_featured": false,
+      "audience_total": 820000,
+      "audience_metric": "projected_physical_attendance",
+      "audience_truth": {
+        "version": "3.0D5.2B15-monumentum-audience-truth-v1",
+        "daily_capacity": 180000,
+        "schedule_days": 5,
+        "weekend_count": 1,
+        "total_event_days": 5,
+        "edition_capacity": 900000,
+        "projected_attendance": 820000,
+        "media_reach": 1200000000,
+        "international_reach": "GLOBAL"
+      },
+      "projected_attendance": 820000,
+      "presentation": {
+        "version": "3.0D5.2B15-monumentum-canon-content-v1",
+        "subtitle": "O EVENTO DOS EVENTOS",
+        "description": "Uma cidade musical temporária, construída durante três anos e realizada a cada quatro anos em um país-sede diferente. Ser convidado já é histórico; comandar uma noite do Monumentum Axis é o ápice da carreira.",
+        "highlights": [
+          {
+            "title": "CICLO DE\n4 ANOS",
+            "icon": "time-outline"
+          },
+          {
+            "title": "SEDE\nGLOBAL",
+            "icon": "globe-outline"
+          },
+          {
+            "title": "CIDADE\nTEMPORÁRIA",
+            "icon": "business-outline"
+          },
+          {
+            "title": "PRESTÍGIO\nMÁXIMO",
+            "icon": "star-outline"
+          }
+        ],
+        "official_media": {
+          "video_available": false,
+          "label": "TRANSMISSÃO GLOBAL NO ANO DO EVENTO",
+          "unavailable_reason": "Conteúdo liberado conforme o ciclo canônico da edição."
+        },
+        "content_source": "festival_brand_catalog",
+        "frontend_fallback_policy": "explicit_unavailable_only"
+      },
+      "economy_calibration_version": "3.0D5.5F5C"
+    }
+  ],
+  "remote_asset_policy": "local_illustrated_assets_for_featured_and_detail_remote_photo_fallback_for_compact_cards",
+  "truth_contract_version": "3.0D5.2B15-festival-truth-contract-v3",
+  "audience_truth_version": "3.0D5.1-canonical-festival-audience-truth-v1",
+  "content_contract_version": "3.0D5.2B-canonical-festival-content-v1",
+  "economy_policy": {
+    "special_global_events_excluded": [
+      "todo-mundo-no-rio",
+      "halftime-show"
+    ],
+    "monument_position": "exceptional_quadrennial_festival_ceiling",
+    "all_festival_money_is_contractual_not_chart_reward": true
+  }
+}

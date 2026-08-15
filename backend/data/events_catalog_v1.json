@@ -1,0 +1,309 @@
+{
+  "version": "3.0D5.2B15C.1-fictitious-festivals-monumentum-runtime-recovery-v1|3.0D5.5F5C-economy",
+  "policy": "core_gated_self_application_or_organic_invitation",
+  "manager_bridge": "3.0-manager-ready-events-contract-v1",
+  "progression_contract": {
+    "version": "3.0D5.2B15C.1-four-regular-fictitious-plus-monumentum-canon-v1",
+    "showcases_are_entry_work": true,
+    "fictitious_festival_count": 4,
+    "real_festival_threshold": "100K+ audience",
+    "ladder": [
+      {
+        "name": "Future Sound Weekender",
+        "capacity": 6500
+      },
+      {
+        "name": "Pulse District",
+        "capacity": 15000
+      },
+      {
+        "name": "New Horizon Festival",
+        "capacity": 30000
+      },
+      {
+        "name": "Skyline Live",
+        "capacity": 55000
+      }
+    ],
+    "canonical_special_event": "monument-music-festival",
+    "regular_fictitious_festival_ids": [
+      "future-sound-weekender",
+      "pulse-district",
+      "new-horizon-festival",
+      "skyline-live"
+    ],
+    "regular_fictitious_festival_count": 4,
+    "canonical_special_event_count": 1,
+    "canonical_special_event_profile": {
+      "id": "monument-music-festival",
+      "name": "Monumentum Music Festival",
+      "cadence_years": 4,
+      "regular_ladder_member": false,
+      "daily_capacity": 180000,
+      "projected_attendance": 820000,
+      "media_reach": 1200000000
+    }
+  },
+  "templates": [
+    {
+      "id": "local-room-showcase",
+      "event_type": "showcase",
+      "tier": 1,
+      "name_pool": [
+        "First Light Sessions",
+        "Neon Room Showcase",
+        "Local Frequency",
+        "Open Stage Nights"
+      ],
+      "venue_pool": [
+        "The Lantern Room",
+        "Signal House",
+        "Afterglow Club",
+        "Northline Studio"
+      ],
+      "capacity": 180,
+      "guarantee": 250,
+      "application_fee": 50,
+      "production_cost": 100,
+      "energy_cost": 14,
+      "min_stage_index": 0,
+      "application_threshold": 8,
+      "invite_threshold": 31,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        2,
+        3
+      ],
+      "application_window_weeks": 1,
+      "visual": {
+        "primary": "#00E5FF",
+        "secondary": "#7B3CFF",
+        "accent": "#FFFFFF"
+      },
+      "festival_catalog_visible": false,
+      "career_role": "entry_showcase",
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "city-club-circuit",
+      "event_type": "showcase",
+      "tier": 2,
+      "name_pool": [
+        "City Pulse Live",
+        "Night Circuit",
+        "Electric Rooms",
+        "The Next Set"
+      ],
+      "venue_pool": [
+        "Metro Hall",
+        "Velvet Terminal",
+        "The Echo District",
+        "Crown Basement"
+      ],
+      "capacity": 650,
+      "guarantee": 1500,
+      "application_fee": 250,
+      "production_cost": 600,
+      "energy_cost": 18,
+      "min_stage_index": 1,
+      "application_threshold": 25,
+      "invite_threshold": 47,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        3,
+        4
+      ],
+      "application_window_weeks": 2,
+      "visual": {
+        "primary": "#E100FF",
+        "secondary": "#FF0055",
+        "accent": "#FFD600"
+      },
+      "festival_catalog_visible": false,
+      "career_role": "club_showcase",
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "future-sound-weekender",
+      "event_type": "festival",
+      "tier": 3,
+      "name_pool": [
+        "Future Sound Weekender"
+      ],
+      "venue_pool": [
+        "Riverside Grounds",
+        "Harbor Park",
+        "Southbank Fields",
+        "Aurora Pavilion"
+      ],
+      "capacity": 6500,
+      "audience_total": 6500,
+      "guarantee": 10000,
+      "application_fee": 1500,
+      "production_cost": 4000,
+      "energy_cost": 24,
+      "min_stage_index": 2,
+      "application_threshold": 40,
+      "invite_threshold": 58,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        5,
+        6
+      ],
+      "application_window_weeks": 3,
+      "visual": {
+        "primary": "#FF6B35",
+        "secondary": "#FFD600",
+        "accent": "#09070F"
+      },
+      "festival_catalog_visible": true,
+      "official_festival": false,
+      "festival_scale": "discovery",
+      "reach_scope": "REGIONAL",
+      "prestige_label": "FESTIVAL DE DESCOBERTA",
+      "discovery_featured": false,
+      "career_role": "first_festival",
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "pulse-district",
+      "event_type": "festival",
+      "tier": 3,
+      "name_pool": [
+        "Pulse District"
+      ],
+      "venue_pool": [
+        "District Park",
+        "Warehouse Fields",
+        "Metro Riverside",
+        "Pulse Grounds"
+      ],
+      "capacity": 15000,
+      "audience_total": 15000,
+      "guarantee": 20000,
+      "application_fee": 2500,
+      "production_cost": 7500,
+      "energy_cost": 27,
+      "min_stage_index": 3,
+      "application_threshold": 50,
+      "invite_threshold": 66,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        6,
+        7
+      ],
+      "application_window_weeks": 3,
+      "visual": {
+        "primary": "#00C8FF",
+        "secondary": "#7A3CFF",
+        "accent": "#FFFFFF"
+      },
+      "festival_catalog_visible": true,
+      "official_festival": false,
+      "festival_scale": "regional",
+      "reach_scope": "REGIONAL",
+      "prestige_label": "CIRCUITO REGIONAL",
+      "discovery_featured": false,
+      "career_role": "regional_festival",
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "new-horizon-festival",
+      "event_type": "festival",
+      "tier": 4,
+      "name_pool": [
+        "New Horizon Festival"
+      ],
+      "venue_pool": [
+        "Horizon Fields",
+        "North Coast Grounds",
+        "Sunline Park",
+        "Open Sky Arena"
+      ],
+      "capacity": 30000,
+      "audience_total": 30000,
+      "guarantee": 60000,
+      "application_fee": 7500,
+      "production_cost": 20000,
+      "energy_cost": 31,
+      "min_stage_index": 3,
+      "application_threshold": 61,
+      "invite_threshold": 74,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        7,
+        8
+      ],
+      "application_window_weeks": 4,
+      "visual": {
+        "primary": "#00D18F",
+        "secondary": "#FFB02E",
+        "accent": "#FFFFFF"
+      },
+      "festival_catalog_visible": true,
+      "official_festival": false,
+      "festival_scale": "rising-national",
+      "reach_scope": "NACIONAL",
+      "prestige_label": "FESTIVAL EM ASCENSÃO",
+      "discovery_featured": false,
+      "career_role": "rising_festival",
+      "economy_calibration_version": "3.0D5.5F5C"
+    },
+    {
+      "id": "skyline-live",
+      "event_type": "festival",
+      "tier": 4,
+      "name_pool": [
+        "Skyline Live"
+      ],
+      "venue_pool": [
+        "Skyline Park",
+        "Central Festival Grounds",
+        "Capital Sound Park",
+        "Metropolitan Fields"
+      ],
+      "capacity": 55000,
+      "audience_total": 55000,
+      "guarantee": 150000,
+      "application_fee": 15000,
+      "production_cost": 50000,
+      "energy_cost": 35,
+      "min_stage_index": 4,
+      "application_threshold": 72,
+      "invite_threshold": 83,
+      "accepts_applications": true,
+      "invite_only": false,
+      "weeks_ahead": [
+        8,
+        9
+      ],
+      "application_window_weeks": 4,
+      "visual": {
+        "primary": "#7B3CFF",
+        "secondary": "#00B8FF",
+        "accent": "#FFFFFF"
+      },
+      "festival_catalog_visible": true,
+      "official_festival": false,
+      "festival_scale": "national",
+      "reach_scope": "NACIONAL",
+      "prestige_label": "PALCO NACIONAL",
+      "discovery_featured": false,
+      "career_role": "national_festival",
+      "economy_calibration_version": "3.0D5.5F5C"
+    }
+  ],
+  "economy_policy": {
+    "paid_options_stage_locked": false,
+    "booking_eligibility_still_applies": true,
+    "special_global_events_excluded": [
+      "todo-mundo-no-rio",
+      "halftime-show"
+    ]
+  }
+}

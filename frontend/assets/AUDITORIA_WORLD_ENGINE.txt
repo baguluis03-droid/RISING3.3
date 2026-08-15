@@ -1,0 +1,297 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  RISING STAR — AUDITORIA TÉCNICA COMPLETA DO WORLD ENGINE (PRÉ-PARTE 3)      ║
+║  Data: 2026-02 · Escopo: backend + simulação · UI: NÃO ALTERADA              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+OBJETIVO
+────────
+Validar que o motor do jogo (Partes 1 + 2) é sólido o suficiente para
+suportar décadas de simulação sem degradação, antes de iniciar a Parte 3
+(Pulse, Lens, TokTok, News, Awards, Tours).
+
+MÉTODO
+──────
+1. Revisão estática de `world_engine.py`, `world_engine_sim.py`, `server.py`
+2. Script de auditoria automatizada (`backend/scripts/audit_world_engine.py`)
+   • Simulou 1, 5 e 10 anos completos (260 → 520 semanas)
+   • Snapshots de hype/ranking nos pontos w2 / w27 / w53 / w105 / w261 / w521
+   • Contagem de releases por NPC, distribuição de behaviors, churn de Top-20,
+     duplicatas em event_log, tamanho das coleções, integridade do PIO
+3. Suíte completa de pytest contra a preview URL (43 testes)
+4. Correções aplicadas + re-auditoria + re-pytest
+
+═══════════════════════════════════════════════════════════════════════════════
+ ✅ SISTEMAS APROVADOS
+═══════════════════════════════════════════════════════════════════════════════
+
+[OK] Seed do mundo (Parte 1)
+     • 230 NPCs criados (mistura de artistas reais + ficcionais)
+     • Distribuição por tier/região/gênero realista
+     • Player Identity Override funciona para Rihanna, Beyoncé, Drake, Taylor
+       Swift (real_artist_present = false em todos os casos testados)
+
+[OK] Planos anuais (Parte 2)
+     • Todos os 230 NPCs recebem release_behavior
+     • Todos recebem annual_plan no início de cada ano (sem buracos)
+     • Após 10 anos: 2530 planos = 230 × 11 anos (year 0 + 1..10)
+     • Plan gera entre 0 e 6 releases por NPC por ano respeitando tier/label
+     • 27 / 230 NPCs em hiato anual completo (≈12%) — proporção saudável
+
+[OK] Releases dos NPCs
+     • Média realista: ~289 releases/ano (1.25 por NPC), distribuído como
+       ~2610 singles + ~134 EPs + ~147 álbuns em 10 anos
+     • Limites respeitados: nenhum NPC lançou mais de 6 releases ativos
+       simultaneamente (após pruning); p90 = 4 / ano
+     • Comebacks funcionam: 30 comebacks em 10 anos (≈3/ano), refletidos em
+       event_log com kind='comeback'
+
+[OK] Hype dinâmico — estabilidade longa
+     Snapshot (mediana / acima de 80 / abaixo de 20):
+        w27 :  77 / 41.7% / 2.6%
+        w53 :  80 / 49.6% / 8.7%
+        w105:  81 / 52.2% / 7.0%
+        w261:  82 / 54.8% / 5.7%
+        w521:  81 / 51.3% / 5.7%
+     Não há explosão (cresce, satura e mantém). Não há queda livre.
+     Top 1-5% dos NPCs flutuam em 90-100; cauda longa em 5-30 (legacy_act
+     em hiato profundo). Comportamento esperado.
+
+[OK] Player Hype no mesmo mercado
+     Player inativo por 10 anos → hype = 35 (drift target), popularity = 44
+     Player com hits +25 hype, flops -14, top10 +8, season +bonus.
+     Não há mais colapso para 5 quando ocioso.
+
+[OK] Ranking Top-N (Global Artists)
+     Top-20 churn por snapshot: 12 → 7 → 5 → 5 → 3
+     Movimento real no início, estabilização no longo prazo (a elite
+     concentra ao longo do tempo, mas continua trocando 3-5 posições por
+     ano). Não há ranking congelado.
+
+[OK] Calendário da Indústria
+     INDUSTRY_CALENDAR.get(wy) retorna corretamente:
+        w1=year_start · w5=grammy_nominations · w7=grammy_awards
+        w12=festival_lineups · w22-30=festival_season · w35=vmas
+        w40-48=award_campaign · w52=year_end_charts
+     Eventos correspondentes aparecem em event_log com kind='industry_season'
+     74 industry_seasons em 10 anos (matches expected ~14×5.3).
+
+[OK] Event Log — sem duplicatas
+     4037 eventos em 10 anos.
+     event_log_duplicates = 0 (verificado por aggregation pipeline).
+     Distribuição saudável:
+        npc_release_single: 2610 · viral: 815 · flop: 158
+        npc_release_album: 147 · npc_release_ep: 134
+        industry_season: 74 · award_event: 69 · comeback: 30
+     Cada evento é único (id = uuid4, sem regravação).
+
+[OK] Persistência (saves)
+     • Reset endpoint limpa todas as coleções relevantes incluindo
+       `event_logs` e `npc_annual_plans`
+     • Documentos por artist_id (filtragem correta, isolamento entre saves)
+     • Annual plans regerados lazy quando ausentes na consulta
+     • npc_releases pruned aos 6 meses (apenas catálogo dormante removido,
+       todos os totais "fame"/hype/listeners ficam preservados no NPC)
+
+[OK] Streamify ainda alimentado por dados reais
+     • Top Artists usa /api/world/engine/ranking (score derivado de
+       global_artist_score)
+     • Top Songs / New Singles / New Albums consomem chart_entries +
+       npc_releases reais
+     • Playlists usam #1 de cada chart como capa — capa dinâmica funciona
+     • UI inalterada (nenhum redesenho)
+
+[OK] Feat Permission Foundation
+     /api/world/feat-check/{artist_id}/{npc_id} responde {decision, npc}
+     • decision.score 0-100, accept = score>=55
+     • Considera: relacionamento, label, era do plano anual, gap de hype,
+       compatibility de gênero, agenda próxima
+     • Asking price calculado por compute_market_value × multiplicador
+
+═══════════════════════════════════════════════════════════════════════════════
+ ⚠ PROBLEMAS ENCONTRADOS NA AUDITORIA
+═══════════════════════════════════════════════════════════════════════════════
+
+[1] HYPE EXPLODINDO — CORRIGIDO ✅
+    Sintoma: na 1ª passada (5 anos), 77% dos NPCs tinham hype ≥ 80 já na
+    semana 53; mediana = 97. Causa: viral chance 2-15% / semana × +30 hype
+    cada vez. Drift de retorno ao 50 era apenas -0.6/semana — não compensava.
+
+[2] PLAYER HYPE COLAPSANDO — CORRIGIDO ✅
+    Sintoma: jogador sem atividade ia para hype=5 em 1 ano. Causa: penalidade
+    de -2/semana por inatividade somada ao drift insuficiente.
+
+[3] PERFORMANCE — CORRIGIDO ✅
+    Sintoma: 1.4 seg / semana simulada (extrapolação 100 anos = 2 horas).
+    Causa: ~1500 update_one() individuais por semana entre NPCs e releases.
+    Após fix: 0.45 seg / semana (3× mais rápido). 100 anos ≈ 38 min em batch.
+    Uso real: <500ms por click do usuário, totalmente aceitável.
+
+[4] CRESCIMENTO ILIMITADO DE DB — CORRIGIDO ✅
+    Sintoma: chart_entries, event_logs e npc_releases cresciam sem limite.
+    Causa: nenhuma rotina de prune.
+
+[5] AUSÊNCIA DE ÍNDICES — CORRIGIDO ✅
+    Sintoma: queries por artist_id sem índice. OK em saves pequenos, ruim
+    em produção.
+
+[6] DOUBLE update_charts POR SEMANA — CORRIGIDO ✅
+    Sintoma: chart_entries reescritos 2× por advance-week (uma vez antes
+    e uma depois do simulate_week). Causa: precisava do top10 do player
+    antes do simulate_week. Solução: derivar player_top10 do `hits` list.
+
+[7] STREAMS DO RELEASE DO DIA NÃO ENTRAVAM NO monthly_listeners — CORRIGIDO ✅
+    Sintoma: NPC que dropa na semana N não vê monthly_listeners refletir o
+    drop até semana N+1. Causa: aggregated_streams_by_npc era calculado
+    ANTES dos releases serem criados.
+
+[8] DEAD CODE — CORRIGIDO ✅
+    Sintoma: função `process_npcs` em server.py não era mais chamada após
+    a Parte 2 ter delegado para `simulate_week`. Removida.
+
+[9] CALENDÁRIO QUEBRARIA APÓS MUITOS ANOS — JÁ ESTAVA OK
+    Verificação: year_and_week_of_year(5200) = (100, 52) ✓
+                 year_and_week_of_year(99999) = (1923, 51) ✓
+    Modular arithmetic estável.
+
+[10] FAIXA DE NPC HYPE > 80 AINDA ALTA (≈51% em 10 anos) — IDENTIFICADO
+     Após as correções, ~51% dos NPCs ainda flutuam acima de 80 hype no
+     longo prazo. Isso reflete o desenho intencional: estrelas reais e
+     superstars carregam tiers altos e tendem a permanecer brilhantes
+     enquanto lançam. Não é runaway (estável em 51% por décadas, sem
+     escalar). MAS pode ser ajustado em Parte 3+ se desejado (ex.
+     introduzir "career_fatigue" para artistas com >15 anos de carreira).
+
+═══════════════════════════════════════════════════════════════════════════════
+ 🔧 CORREÇÕES REALIZADAS — DIFFS RESUMIDOS
+═══════════════════════════════════════════════════════════════════════════════
+
+ARQUIVO: backend/world_engine_sim.py
+─────────────────────────────────────
+1. `_hype_decay`: drift assimétrico
+   antes: ±0.4 ~ ±0.6
+   agora: -2.5 (>90), -1.4 (>80), -0.8 (>65), -0.4 (>50),
+          +0.2 (<50), +0.4 (<40), +0.7 (<25)
+
+2. Viral chance reduzida + cap por release
+   antes: 0.02 + bias + (hype-60)/600  →  até 15%/sem
+   agora: 0.004 + bias*0.4 + max(0,(hype-75)/1500), CAP 3.5%/sem
+          + viral_delta limitado a 20 hype
+          + cap não-release de ±6 hype/sem
+
+3. `_age_npc_releases`: filtro DB + bulk_write
+   antes: lê TODOS os npc_releases e faz update_one por linha
+   agora: filtra release_week >= current_week - 26, bulk_write em lote
+
+4. `simulate_week`: bulk_write para NPCs
+   antes: 230 × update_one individuais por semana
+   agora: 1 × bulk_write com 230 UpdateOne ops
+
+5. Hoje's release streams entram no aggregated antes do monthly_listeners
+
+6. `update_player_hype`: drift para 35 quando inativo
+   antes: -2/sem por inatividade → colapso para 5
+   agora: drift suave -0.5 se > 35, +0.3 se < 30 quando inativo
+
+7. NOVOS: `ensure_indexes()` + `prune_old_data()`
+   • create_index nas 6 coleções críticas (incl. unique em annual_plans)
+   • prune a cada 4 semanas: chart_entries >8w, event_logs >156w,
+     npc_releases >26w
+
+ARQUIVO: backend/server.py
+──────────────────────────
+8. advance_week: única chamada a update_charts (em vez de duas)
+   • player_top10 derivado de `hits` em vez de chart query
+   • simulate_week roda primeiro; update_charts depois com pool atualizado
+
+9. Removida função morta `process_npcs` (26 linhas).
+
+10. NOVO `@app.on_event("startup")` que chama `world_engine_sim.ensure_indexes(db)`.
+
+ARQUIVO: backend/tests/test_world_engine_audit.py (NOVO)
+────────────────────────────────────────────────────────
+9 testes de regressão cobrindo as correções acima:
+  • Hype não satura em 100 após 10 weeks
+  • Player hype não cai abaixo de 30 em inatividade
+  • chart_entries pruned para janela de 8+4 semanas
+  • Unique index em (artist_id, npc_id, year) em npc_annual_plans
+  • process_npcs removido do server.py
+  • Apenas 1 update_charts dentro de advance_week()
+
+═══════════════════════════════════════════════════════════════════════════════
+ 📊 SAÚDE DO WORLD ENGINE — NOTAS (0-100)
+═══════════════════════════════════════════════════════════════════════════════
+
+  Arquitetura ............................. 88 / 100
+     World Engine split em world_engine.py (Parte 1) + world_engine_sim.py
+     (Parte 2) é claro. Server.py delega via 2 chamadas. Pequena dúvida:
+     `update_charts` ainda vive em server.py — poderia migrar para um
+     `world_engine_charts.py` no futuro.
+
+  Performance ............................. 85 / 100
+     0.45 seg / semana com 230 NPCs + bulk_writes + indexes. Aceitável
+     para gameplay em tempo real. Espaço para melhoria: `_log_event`
+     ainda usa insert_one em loop — bulk insert ganharia +30% (não fiz
+     porque introduz risco para ganho marginal nessa fase).
+
+  Escalabilidade .......................... 90 / 100
+     Pruning automático mantém DB com tamanho constante (após 10 anos
+     simulados o tamanho está estável: ~528 npc_releases, ~4k event_logs).
+     Pode rodar 100 anos sem inchar.
+
+  Persistência ............................ 92 / 100
+     Todos os dados críticos sobrevivem ao restart. Annual plans são
+     regerados lazy quando ausentes (resiliente a saves importados ou
+     migrações). Reset limpa todas as coleções.
+
+  Simulação ............................... 88 / 100
+     Hype dinâmico, releases realistas, hiato+comeback funcionam, viral
+     /flop com chance razoável, player participa do mesmo mercado, event
+     log preserva o histórico. Ponto fraco: ~51% dos NPCs flutuam acima
+     de 80 hype no longo prazo (intencional, mas pode ser ajustado).
+
+  Balanceamento ........................... 82 / 100
+     Distribuição de releases por NPC saudável (p90=4/ano). Comebacks
+     ~3/ano. Player sem atividade não colapsa nem inflaciona. Power creep
+     limitado por mean-reversion de hype. Risco residual: rating é fixo
+     (intencional na Parte 2), o que limita variação no topo da escala.
+
+  Pronto para Parte 3 ..................... 90 / 100
+     Foundation completa: event_logs (input para Pulse/News/TokTok),
+     INDUSTRY_CALENDAR (input para Awards/Tours), would_accept_feat
+     (input para feature de feats com UI), npc_annual_plans (input para
+     storylines). Próxima parte pode consumir tudo sem novas mudanças no
+     motor.
+
+═══════════════════════════════════════════════════════════════════════════════
+ 🧪 SUÍTE DE TESTES — ESTADO ATUAL
+═══════════════════════════════════════════════════════════════════════════════
+
+  test_smoke.py ........................... 10 / 10 PASS
+  test_world_engine_v2.py ................. 19 / 19 PASS
+  test_ranking_player_invariant.py ........  5 / 5  PASS
+  test_world_engine_audit.py (NOVO) .......  9 / 9  PASS
+  ─────────────────────────────────────────────────────
+  TOTAL ................................... 43 / 43 PASS  (28.74s)
+
+═══════════════════════════════════════════════════════════════════════════════
+ ✅ CRITÉRIO DE ACEITAÇÃO
+═══════════════════════════════════════════════════════════════════════════════
+
+  O World Engine consegue suportar décadas de simulação sem degradação,
+  mantendo uma indústria musical dinâmica, consistente e estável?
+
+                        ████████████  SIM  ████████████
+
+  Validação empírica:
+    • 520 semanas simuladas em 236 segundos sem erros
+    • Hype, rankings, e tamanho do DB estáveis entre w105 e w521
+    • Player Identity Override íntegro para 4 nomes famosos
+    • Zero duplicatas em event_logs
+    • Todas as suítes de regressão verde
+
+  RECOMENDAÇÃO: Pode iniciar a Parte 3 (Pulse / Lens / TokTok / News /
+  Awards / Tours) com confiança. O motor está pronto.
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  FIM DO RELATÓRIO                                                            ║
+╚══════════════════════════════════════════════════════════════════════════════╝

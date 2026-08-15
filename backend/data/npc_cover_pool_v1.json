@@ -1,0 +1,2368 @@
+{
+  "version": "npc_cover_pool_v1",
+  "description": "Generic NPC release cover asset pool. Player releases keep user-uploaded/gallery covers; NPC releases pick one stable asset and save it on the release.",
+  "count": 236,
+  "anti_repeat_window": 5,
+  "covers": [
+    {
+      "id": "npc_cover_001",
+      "filename": "npc_cover_001.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_001.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_001.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "0228d0a9aa579b849cd644711fd59972.jpg",
+      "sha1": "541c4ab3fd3c"
+    },
+    {
+      "id": "npc_cover_002",
+      "filename": "npc_cover_002.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_002.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_002.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "03e9e73e5bb09e642033ecd02b4c0542.jpg",
+      "sha1": "667175da1fa7"
+    },
+    {
+      "id": "npc_cover_003",
+      "filename": "npc_cover_003.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_003.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_003.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "0f235447-f69d-43ad-88e8-f5f43c708b8b.jpg",
+      "sha1": "994f83f22b82"
+    },
+    {
+      "id": "npc_cover_004",
+      "filename": "npc_cover_004.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_004.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_004.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "1403f631-2fa9-4438-9fb0-e18601d570ad.jpg",
+      "sha1": "c1284c3297ad"
+    },
+    {
+      "id": "npc_cover_005",
+      "filename": "npc_cover_005.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_005.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_005.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "147659abbcf3c15093dcfd60448cbe9b.jpg",
+      "sha1": "0b09db4c59be"
+    },
+    {
+      "id": "npc_cover_006",
+      "filename": "npc_cover_006.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_006.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_006.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "173a944956bca1e01e0c5e22307e9de9.jpg",
+      "sha1": "1691f03609f8"
+    },
+    {
+      "id": "npc_cover_007",
+      "filename": "npc_cover_007.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_007.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_007.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "1c970e25-377a-4380-b574-3be5023773b4.jpg",
+      "sha1": "b260d5cba944"
+    },
+    {
+      "id": "npc_cover_008",
+      "filename": "npc_cover_008.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_008.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_008.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "1d0b97a8-5913-43e4-92b1-f52cbe236f3f.jpg",
+      "sha1": "09efca4836a8"
+    },
+    {
+      "id": "npc_cover_009",
+      "filename": "npc_cover_009.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_009.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_009.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "1millikarat-KQ_DwS1225o-unsplash.jpg",
+      "sha1": "2d088c7853b6"
+    },
+    {
+      "id": "npc_cover_010",
+      "filename": "npc_cover_010.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_010.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_010.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "2656f151-7897-4f82-9233-407745352971.jpg",
+      "sha1": "52a1fe547129"
+    },
+    {
+      "id": "npc_cover_011",
+      "filename": "npc_cover_011.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_011.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_011.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "2a11989b-0ddc-4cd4-a37a-8dcbd11231e6.jpg",
+      "sha1": "df0129316978"
+    },
+    {
+      "id": "npc_cover_012",
+      "filename": "npc_cover_012.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_012.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_012.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "2e6c9ae1-c88f-402c-bbd7-26de8f3c3985.jpg",
+      "sha1": "439d4a62d820"
+    },
+    {
+      "id": "npc_cover_013",
+      "filename": "npc_cover_013.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_013.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_013.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "2f1a05f718ba05ac964f03c2454da2bb.jpg",
+      "sha1": "96f9258f3bfb"
+    },
+    {
+      "id": "npc_cover_014",
+      "filename": "npc_cover_014.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_014.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_014.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "32f4712f5c892ea5cc24dc9829d784da.jpg",
+      "sha1": "860522114e53"
+    },
+    {
+      "id": "npc_cover_015",
+      "filename": "npc_cover_015.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_015.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_015.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "340249d1-c433-43bd-842b-07b58a8fed8b.jpg",
+      "sha1": "e3fcf32f6fe1"
+    },
+    {
+      "id": "npc_cover_016",
+      "filename": "npc_cover_016.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_016.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_016.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "396fd000-ff27-494f-b5cf-466e871f5494.jpg",
+      "sha1": "a6b7bf7260cc"
+    },
+    {
+      "id": "npc_cover_017",
+      "filename": "npc_cover_017.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_017.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_017.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "39b1d54e2707a67caae6a28bd283ae69.jpg",
+      "sha1": "af7761ac18c9"
+    },
+    {
+      "id": "npc_cover_018",
+      "filename": "npc_cover_018.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_018.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_018.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "3ab91c74-9121-4c72-b182-64810d6652d7.jpg",
+      "sha1": "41c241ca5ece"
+    },
+    {
+      "id": "npc_cover_019",
+      "filename": "npc_cover_019.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_019.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_019.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "3b7496e725c7211831e9648fd0705010.jpg",
+      "sha1": "9d41dc9d3fa5"
+    },
+    {
+      "id": "npc_cover_020",
+      "filename": "npc_cover_020.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_020.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_020.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "3db96858-df0a-494c-bea3-f27afd9bce35.jpg",
+      "sha1": "f88dbc403e03"
+    },
+    {
+      "id": "npc_cover_021",
+      "filename": "npc_cover_021.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_021.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_021.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "3dee38d8-7591-4f36-979b-cdeefb6215bd.jpg",
+      "sha1": "919688734ea6"
+    },
+    {
+      "id": "npc_cover_022",
+      "filename": "npc_cover_022.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_022.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_022.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "46958554-053a-4e75-9fc2-73b43944ac92.jpg",
+      "sha1": "83a7ea4644d6"
+    },
+    {
+      "id": "npc_cover_023",
+      "filename": "npc_cover_023.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_023.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_023.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "4735b273-0362-4122-9432-98f5d023dfd9.jpg",
+      "sha1": "6b0c5a506522"
+    },
+    {
+      "id": "npc_cover_024",
+      "filename": "npc_cover_024.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_024.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_024.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "497bc6a5-7e21-4b3d-a442-03e20f887f98.jpg",
+      "sha1": "0b5417bff88c"
+    },
+    {
+      "id": "npc_cover_025",
+      "filename": "npc_cover_025.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_025.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_025.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "4ff174cd-489b-4ddf-9dcc-09cebd5e19eb.jpg",
+      "sha1": "cc730f0e30be"
+    },
+    {
+      "id": "npc_cover_026",
+      "filename": "npc_cover_026.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_026.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_026.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "53a1c57a-5937-49af-ab4b-c18b08b662fd.jpg",
+      "sha1": "d765b108572d"
+    },
+    {
+      "id": "npc_cover_027",
+      "filename": "npc_cover_027.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_027.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_027.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "5c330791-b7c5-4a0a-b172-d27c13e6707b.jpg",
+      "sha1": "3b3449882517"
+    },
+    {
+      "id": "npc_cover_028",
+      "filename": "npc_cover_028.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_028.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_028.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "5fa569abd0d03573be92df06c2f82a0d.jpg",
+      "sha1": "b873a7919234"
+    },
+    {
+      "id": "npc_cover_029",
+      "filename": "npc_cover_029.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_029.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_029.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "6519b0bb-e12b-4476-9080-8f8c34ea760c.jpg",
+      "sha1": "e4e20bf1d7fb"
+    },
+    {
+      "id": "npc_cover_030",
+      "filename": "npc_cover_030.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_030.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_030.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "6ad9b187-9f48-43cf-9975-253de68912df.jpg",
+      "sha1": "16bfc289d30b"
+    },
+    {
+      "id": "npc_cover_031",
+      "filename": "npc_cover_031.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_031.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_031.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "7137afd6-bfe7-43df-bb11-c5d122268184.jpg",
+      "sha1": "e4437460249d"
+    },
+    {
+      "id": "npc_cover_032",
+      "filename": "npc_cover_032.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_032.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_032.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "71b06676-2d3b-4b21-894a-14445ab55961.jpg",
+      "sha1": "c61c3d04f663"
+    },
+    {
+      "id": "npc_cover_033",
+      "filename": "npc_cover_033.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_033.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_033.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "71de314d-8d80-4d38-9225-0805b62868bf.jpg",
+      "sha1": "bf158b92b8ab"
+    },
+    {
+      "id": "npc_cover_034",
+      "filename": "npc_cover_034.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_034.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_034.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "7244daac-6b1c-4ecc-8237-7decd51ecb79.jpg",
+      "sha1": "32276d03c46f"
+    },
+    {
+      "id": "npc_cover_035",
+      "filename": "npc_cover_035.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_035.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_035.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "75f4bae2-aa2b-4a23-bd45-35dc14ee51db.jpg",
+      "sha1": "d8c77e4423b4"
+    },
+    {
+      "id": "npc_cover_036",
+      "filename": "npc_cover_036.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_036.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_036.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "76838410-4733-420a-8a70-0b4b221f4810.jpg",
+      "sha1": "97d8f3fc0926"
+    },
+    {
+      "id": "npc_cover_037",
+      "filename": "npc_cover_037.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_037.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_037.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "7a279d28-2b13-44ab-8c55-b23e13d010f6.jpg",
+      "sha1": "2a46bf48201f"
+    },
+    {
+      "id": "npc_cover_038",
+      "filename": "npc_cover_038.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_038.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_038.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "7c23f26b-485a-4fe7-9ffc-c2833a1db1a0.jpg",
+      "sha1": "4b3dcc1cb05a"
+    },
+    {
+      "id": "npc_cover_039",
+      "filename": "npc_cover_039.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_039.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_039.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "8041f858-5b20-4c9c-bd2b-bed12d47afb4.jpg",
+      "sha1": "35bbd0791386"
+    },
+    {
+      "id": "npc_cover_040",
+      "filename": "npc_cover_040.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_040.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_040.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "80f4ee7e-99b2-4fd5-83a1-9d5260d2b5bb.jpg",
+      "sha1": "007c6e435a2a"
+    },
+    {
+      "id": "npc_cover_041",
+      "filename": "npc_cover_041.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_041.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_041.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "8232b919-eed3-46b2-be1a-c90326fe87d4.jpg",
+      "sha1": "8afe436559f4"
+    },
+    {
+      "id": "npc_cover_042",
+      "filename": "npc_cover_042.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_042.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_042.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "8a261feb-d78e-45e6-ad01-8876321cbb05.jpg",
+      "sha1": "cd9ef411af30"
+    },
+    {
+      "id": "npc_cover_043",
+      "filename": "npc_cover_043.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_043.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_043.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "8d565574-0f77-430c-96fe-014f36222564.jpg",
+      "sha1": "1edc200645c8"
+    },
+    {
+      "id": "npc_cover_044",
+      "filename": "npc_cover_044.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_044.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_044.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "94518390-b218-4f46-92c2-8bb1f7c1504e.jpg",
+      "sha1": "ba8ca8df6a29"
+    },
+    {
+      "id": "npc_cover_045",
+      "filename": "npc_cover_045.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_045.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_045.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "9c077aa2-cf61-4874-a895-fd54a921b7d8.jpg",
+      "sha1": "7074137fbc51"
+    },
+    {
+      "id": "npc_cover_046",
+      "filename": "npc_cover_046.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_046.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_046.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "9c66e9d8-25e8-4c4c-b0ea-24a09aa7e94a.jpg",
+      "sha1": "4d205a0c82f3"
+    },
+    {
+      "id": "npc_cover_047",
+      "filename": "npc_cover_047.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_047.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_047.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_31_57 (1).png",
+      "sha1": "d49035d7d45a"
+    },
+    {
+      "id": "npc_cover_048",
+      "filename": "npc_cover_048.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_048.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_048.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_31_57 (2).png",
+      "sha1": "735a9b41d0b5"
+    },
+    {
+      "id": "npc_cover_049",
+      "filename": "npc_cover_049.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_049.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_049.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_31_57 (3).png",
+      "sha1": "6a35111e6e0b"
+    },
+    {
+      "id": "npc_cover_050",
+      "filename": "npc_cover_050.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_050.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_050.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_31_57 (4).png",
+      "sha1": "0b357cff5792"
+    },
+    {
+      "id": "npc_cover_051",
+      "filename": "npc_cover_051.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_051.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_051.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_31_59 (5).png",
+      "sha1": "b030247ec293"
+    },
+    {
+      "id": "npc_cover_052",
+      "filename": "npc_cover_052.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_052.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_052.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_32_00 (6).png",
+      "sha1": "78a497a0ff19"
+    },
+    {
+      "id": "npc_cover_053",
+      "filename": "npc_cover_053.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_053.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_053.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_32_00 (7).png",
+      "sha1": "368563f0a5f3"
+    },
+    {
+      "id": "npc_cover_054",
+      "filename": "npc_cover_054.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_054.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_054.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_32_00 (8).png",
+      "sha1": "073cc1a91b19"
+    },
+    {
+      "id": "npc_cover_055",
+      "filename": "npc_cover_055.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_055.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_055.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_32_01 (10).png",
+      "sha1": "59c6b7f0dbe9"
+    },
+    {
+      "id": "npc_cover_056",
+      "filename": "npc_cover_056.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_056.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_056.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_32_01 (9).png",
+      "sha1": "19a073961857"
+    },
+    {
+      "id": "npc_cover_057",
+      "filename": "npc_cover_057.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_057.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_057.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_35_11 (1).png",
+      "sha1": "6d5374c466d4"
+    },
+    {
+      "id": "npc_cover_058",
+      "filename": "npc_cover_058.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_058.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_058.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_35_12 (3).png",
+      "sha1": "5465eb42117a"
+    },
+    {
+      "id": "npc_cover_059",
+      "filename": "npc_cover_059.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_059.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_059.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_35_12 (5).png",
+      "sha1": "34c8f6464ca2"
+    },
+    {
+      "id": "npc_cover_060",
+      "filename": "npc_cover_060.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_060.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_060.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_35_13 (7).png",
+      "sha1": "29a9c33ff50a"
+    },
+    {
+      "id": "npc_cover_061",
+      "filename": "npc_cover_061.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_061.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_061.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_10 (1).png",
+      "sha1": "81cb275ab449"
+    },
+    {
+      "id": "npc_cover_062",
+      "filename": "npc_cover_062.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_062.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_062.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_10 (2).png",
+      "sha1": "b729dc8d01ea"
+    },
+    {
+      "id": "npc_cover_063",
+      "filename": "npc_cover_063.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_063.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_063.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_10 (4).png",
+      "sha1": "fd9a24567721"
+    },
+    {
+      "id": "npc_cover_064",
+      "filename": "npc_cover_064.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_064.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_064.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_11 (5).png",
+      "sha1": "59892d401d59"
+    },
+    {
+      "id": "npc_cover_065",
+      "filename": "npc_cover_065.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_065.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_065.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_12 (10).png",
+      "sha1": "e8cf2e9c061f"
+    },
+    {
+      "id": "npc_cover_066",
+      "filename": "npc_cover_066.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_066.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_066.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_12 (7).png",
+      "sha1": "53860f57c32d"
+    },
+    {
+      "id": "npc_cover_067",
+      "filename": "npc_cover_067.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_067.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_067.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_12 (8).png",
+      "sha1": "f8ae9deb3b88"
+    },
+    {
+      "id": "npc_cover_068",
+      "filename": "npc_cover_068.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_068.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_068.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_38_12 (9).png",
+      "sha1": "7995be45cd97"
+    },
+    {
+      "id": "npc_cover_069",
+      "filename": "npc_cover_069.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_069.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_069.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_46_25.png",
+      "sha1": "1efa0af2f20b"
+    },
+    {
+      "id": "npc_cover_070",
+      "filename": "npc_cover_070.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_070.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_070.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_49_37.png",
+      "sha1": "b24f69fb1819"
+    },
+    {
+      "id": "npc_cover_071",
+      "filename": "npc_cover_071.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_071.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_071.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_49_44.png",
+      "sha1": "1f10c9fc5102"
+    },
+    {
+      "id": "npc_cover_072",
+      "filename": "npc_cover_072.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_072.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_072.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_49_52.png",
+      "sha1": "739f6fed7dbe"
+    },
+    {
+      "id": "npc_cover_073",
+      "filename": "npc_cover_073.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_073.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_073.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_50_14.png",
+      "sha1": "a2e2b5a3710e"
+    },
+    {
+      "id": "npc_cover_074",
+      "filename": "npc_cover_074.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_074.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_074.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_24 (1).png",
+      "sha1": "fb408ad2f1d6"
+    },
+    {
+      "id": "npc_cover_075",
+      "filename": "npc_cover_075.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_075.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_075.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_24 (2).png",
+      "sha1": "41b30d50eab6"
+    },
+    {
+      "id": "npc_cover_076",
+      "filename": "npc_cover_076.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_076.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_076.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_25 (3).png",
+      "sha1": "d4c3a4e73116"
+    },
+    {
+      "id": "npc_cover_077",
+      "filename": "npc_cover_077.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_077.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_077.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_25 (4).png",
+      "sha1": "63b8032deab9"
+    },
+    {
+      "id": "npc_cover_078",
+      "filename": "npc_cover_078.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_078.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_078.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_25 (5).png",
+      "sha1": "c6bee8680aab"
+    },
+    {
+      "id": "npc_cover_079",
+      "filename": "npc_cover_079.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_079.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_079.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_25 (6).png",
+      "sha1": "6876cf27f692"
+    },
+    {
+      "id": "npc_cover_080",
+      "filename": "npc_cover_080.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_080.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_080.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_26 (7).png",
+      "sha1": "605edf05b060"
+    },
+    {
+      "id": "npc_cover_081",
+      "filename": "npc_cover_081.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_081.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_081.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_26 (8).png",
+      "sha1": "5f7b4b618683"
+    },
+    {
+      "id": "npc_cover_082",
+      "filename": "npc_cover_082.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_082.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_082.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_26 (9).png",
+      "sha1": "397a9d403e49"
+    },
+    {
+      "id": "npc_cover_083",
+      "filename": "npc_cover_083.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_083.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_083.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_51_27 (10).png",
+      "sha1": "1efaf3d97ba6"
+    },
+    {
+      "id": "npc_cover_084",
+      "filename": "npc_cover_084.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_084.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_084.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_42 (1).png",
+      "sha1": "c2031f8a4b9e"
+    },
+    {
+      "id": "npc_cover_085",
+      "filename": "npc_cover_085.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_085.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_085.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_43 (2).png",
+      "sha1": "28bcfcc9858c"
+    },
+    {
+      "id": "npc_cover_086",
+      "filename": "npc_cover_086.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_086.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_086.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_43 (3).png",
+      "sha1": "0b2d1db382d8"
+    },
+    {
+      "id": "npc_cover_087",
+      "filename": "npc_cover_087.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_087.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_087.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_43 (4).png",
+      "sha1": "444bfd7a7bc8"
+    },
+    {
+      "id": "npc_cover_088",
+      "filename": "npc_cover_088.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_088.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_088.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_44 (5).png",
+      "sha1": "4ea47f312187"
+    },
+    {
+      "id": "npc_cover_089",
+      "filename": "npc_cover_089.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_089.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_089.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_44 (6).png",
+      "sha1": "6a285e5a8b84"
+    },
+    {
+      "id": "npc_cover_090",
+      "filename": "npc_cover_090.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_090.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_090.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_44 (7).png",
+      "sha1": "a45f38f28d00"
+    },
+    {
+      "id": "npc_cover_091",
+      "filename": "npc_cover_091.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_091.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_091.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_45 (8).png",
+      "sha1": "fdf53a651de0"
+    },
+    {
+      "id": "npc_cover_092",
+      "filename": "npc_cover_092.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_092.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_092.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_45 (9).png",
+      "sha1": "5b120288f078"
+    },
+    {
+      "id": "npc_cover_093",
+      "filename": "npc_cover_093.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_093.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_093.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_53_46 (10).png",
+      "sha1": "a4e777b07069"
+    },
+    {
+      "id": "npc_cover_094",
+      "filename": "npc_cover_094.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_094.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_094.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_03 (1).png",
+      "sha1": "3968f0520ed0"
+    },
+    {
+      "id": "npc_cover_095",
+      "filename": "npc_cover_095.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_095.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_095.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_04 (2).png",
+      "sha1": "352b84fa5232"
+    },
+    {
+      "id": "npc_cover_096",
+      "filename": "npc_cover_096.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_096.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_096.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_04 (3).png",
+      "sha1": "7e9ec4bb3f63"
+    },
+    {
+      "id": "npc_cover_097",
+      "filename": "npc_cover_097.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_097.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_097.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_05 (4).png",
+      "sha1": "8dabe1c5ae9e"
+    },
+    {
+      "id": "npc_cover_098",
+      "filename": "npc_cover_098.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_098.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_098.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_06 (5).png",
+      "sha1": "40f58333ad7c"
+    },
+    {
+      "id": "npc_cover_099",
+      "filename": "npc_cover_099.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_099.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_099.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_06 (6).png",
+      "sha1": "f952c6064332"
+    },
+    {
+      "id": "npc_cover_100",
+      "filename": "npc_cover_100.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_100.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_100.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_06 (7).png",
+      "sha1": "4a26934f0664"
+    },
+    {
+      "id": "npc_cover_101",
+      "filename": "npc_cover_101.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_101.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_101.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_07 (10).png",
+      "sha1": "57b22e4d85a4"
+    },
+    {
+      "id": "npc_cover_102",
+      "filename": "npc_cover_102.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_102.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_102.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_07 (8).png",
+      "sha1": "8cac74f3dde1"
+    },
+    {
+      "id": "npc_cover_103",
+      "filename": "npc_cover_103.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_103.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_103.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_57_07 (9).png",
+      "sha1": "063ba2bacd85"
+    },
+    {
+      "id": "npc_cover_104",
+      "filename": "npc_cover_104.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_104.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_104.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_39 (1).png",
+      "sha1": "6ae2bebab20c"
+    },
+    {
+      "id": "npc_cover_105",
+      "filename": "npc_cover_105.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_105.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_105.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_39 (2).png",
+      "sha1": "6d30ac802f00"
+    },
+    {
+      "id": "npc_cover_106",
+      "filename": "npc_cover_106.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_106.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_106.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_40 (3).png",
+      "sha1": "fa0bd18fa1f7"
+    },
+    {
+      "id": "npc_cover_107",
+      "filename": "npc_cover_107.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_107.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_107.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_40 (4).png",
+      "sha1": "ad1dc05716d2"
+    },
+    {
+      "id": "npc_cover_108",
+      "filename": "npc_cover_108.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_108.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_108.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_40 (5).png",
+      "sha1": "de44d18248a1"
+    },
+    {
+      "id": "npc_cover_109",
+      "filename": "npc_cover_109.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_109.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_109.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_40 (6).png",
+      "sha1": "3dc05b7d8b0c"
+    },
+    {
+      "id": "npc_cover_110",
+      "filename": "npc_cover_110.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_110.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_110.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_40 (7).png",
+      "sha1": "4876d86bccab"
+    },
+    {
+      "id": "npc_cover_111",
+      "filename": "npc_cover_111.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_111.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_111.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_41 (10).png",
+      "sha1": "6e7f39cb0788"
+    },
+    {
+      "id": "npc_cover_112",
+      "filename": "npc_cover_112.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_112.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_112.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_41 (8).png",
+      "sha1": "2cbc26ad494d"
+    },
+    {
+      "id": "npc_cover_113",
+      "filename": "npc_cover_113.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_113.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_113.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 19_59_41 (9).png",
+      "sha1": "67faf7a9a633"
+    },
+    {
+      "id": "npc_cover_114",
+      "filename": "npc_cover_114.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_114.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_114.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_05 (1).png",
+      "sha1": "f9935a285374"
+    },
+    {
+      "id": "npc_cover_115",
+      "filename": "npc_cover_115.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_115.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_115.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_05 (2).png",
+      "sha1": "feb0259519be"
+    },
+    {
+      "id": "npc_cover_116",
+      "filename": "npc_cover_116.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_116.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_116.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_06 (3).png",
+      "sha1": "24455817a007"
+    },
+    {
+      "id": "npc_cover_117",
+      "filename": "npc_cover_117.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_117.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_117.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_06 (4).png",
+      "sha1": "512cf82b2daf"
+    },
+    {
+      "id": "npc_cover_118",
+      "filename": "npc_cover_118.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_118.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_118.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_07 (5).png",
+      "sha1": "86c56b3ae0af"
+    },
+    {
+      "id": "npc_cover_119",
+      "filename": "npc_cover_119.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_119.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_119.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_07 (6).png",
+      "sha1": "2cf8cf9347f2"
+    },
+    {
+      "id": "npc_cover_120",
+      "filename": "npc_cover_120.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_120.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_120.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_07 (7).png",
+      "sha1": "c2caa78ba966"
+    },
+    {
+      "id": "npc_cover_121",
+      "filename": "npc_cover_121.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_121.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_121.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_07 (8).png",
+      "sha1": "bc40d6ae3e64"
+    },
+    {
+      "id": "npc_cover_122",
+      "filename": "npc_cover_122.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_122.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_122.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_08 (10).png",
+      "sha1": "887764abb2cb"
+    },
+    {
+      "id": "npc_cover_123",
+      "filename": "npc_cover_123.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_123.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_123.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_04_08 (9).png",
+      "sha1": "16d409816de7"
+    },
+    {
+      "id": "npc_cover_124",
+      "filename": "npc_cover_124.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_124.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_124.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_54 (1).png",
+      "sha1": "e23daa9458eb"
+    },
+    {
+      "id": "npc_cover_125",
+      "filename": "npc_cover_125.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_125.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_125.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_54 (2).png",
+      "sha1": "f1cdd5c18d6a"
+    },
+    {
+      "id": "npc_cover_126",
+      "filename": "npc_cover_126.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_126.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_126.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_54 (3).png",
+      "sha1": "260fd1ed8db9"
+    },
+    {
+      "id": "npc_cover_127",
+      "filename": "npc_cover_127.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_127.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_127.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_54 (4).png",
+      "sha1": "2152c37e41a0"
+    },
+    {
+      "id": "npc_cover_128",
+      "filename": "npc_cover_128.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_128.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_128.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_55 (5).png",
+      "sha1": "fec4d716d108"
+    },
+    {
+      "id": "npc_cover_129",
+      "filename": "npc_cover_129.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_129.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_129.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_55 (6).png",
+      "sha1": "b6080380c144"
+    },
+    {
+      "id": "npc_cover_130",
+      "filename": "npc_cover_130.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_130.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_130.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_55 (7).png",
+      "sha1": "2f6fd974b737"
+    },
+    {
+      "id": "npc_cover_131",
+      "filename": "npc_cover_131.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_131.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_131.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_55 (8).png",
+      "sha1": "b5c0721382b1"
+    },
+    {
+      "id": "npc_cover_132",
+      "filename": "npc_cover_132.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_132.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_132.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_56 (10).png",
+      "sha1": "bd820c29087f"
+    },
+    {
+      "id": "npc_cover_133",
+      "filename": "npc_cover_133.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_133.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_133.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_08_56 (9).png",
+      "sha1": "015664d16f24"
+    },
+    {
+      "id": "npc_cover_134",
+      "filename": "npc_cover_134.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_134.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_134.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_35 (1).png",
+      "sha1": "c87fe562ad33"
+    },
+    {
+      "id": "npc_cover_135",
+      "filename": "npc_cover_135.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_135.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_135.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_36 (2).png",
+      "sha1": "dec86047d079"
+    },
+    {
+      "id": "npc_cover_136",
+      "filename": "npc_cover_136.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_136.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_136.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_36 (3).png",
+      "sha1": "d7c0b066ab75"
+    },
+    {
+      "id": "npc_cover_137",
+      "filename": "npc_cover_137.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_137.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_137.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_36 (4).png",
+      "sha1": "5fbb3dc7a954"
+    },
+    {
+      "id": "npc_cover_138",
+      "filename": "npc_cover_138.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_138.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_138.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_36 (5).png",
+      "sha1": "1b97fc4e1b8f"
+    },
+    {
+      "id": "npc_cover_139",
+      "filename": "npc_cover_139.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_139.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_139.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_37 (6).png",
+      "sha1": "0ef76b497839"
+    },
+    {
+      "id": "npc_cover_140",
+      "filename": "npc_cover_140.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_140.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_140.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_37 (7).png",
+      "sha1": "b425c8260ea7"
+    },
+    {
+      "id": "npc_cover_141",
+      "filename": "npc_cover_141.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_141.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_141.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_37 (8).png",
+      "sha1": "ec7927d8b809"
+    },
+    {
+      "id": "npc_cover_142",
+      "filename": "npc_cover_142.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_142.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_142.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_38 (10).png",
+      "sha1": "160a0f980c99"
+    },
+    {
+      "id": "npc_cover_143",
+      "filename": "npc_cover_143.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_143.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_143.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_12_38 (9).png",
+      "sha1": "639b79ee082f"
+    },
+    {
+      "id": "npc_cover_144",
+      "filename": "npc_cover_144.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_144.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_144.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_14 (1) (1).png",
+      "sha1": "ec48e3395ec7"
+    },
+    {
+      "id": "npc_cover_145",
+      "filename": "npc_cover_145.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_145.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_145.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_14 (2) (1).png",
+      "sha1": "26d4a68e6560"
+    },
+    {
+      "id": "npc_cover_146",
+      "filename": "npc_cover_146.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_146.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_146.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_14 (4) (1).png",
+      "sha1": "e6616a180067"
+    },
+    {
+      "id": "npc_cover_147",
+      "filename": "npc_cover_147.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_147.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_147.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_15 (5) (1).png",
+      "sha1": "db04116580d2"
+    },
+    {
+      "id": "npc_cover_148",
+      "filename": "npc_cover_148.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_148.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_148.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_16 (6) (1).png",
+      "sha1": "8be236efcf90"
+    },
+    {
+      "id": "npc_cover_149",
+      "filename": "npc_cover_149.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_149.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_149.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_16 (7) (1).png",
+      "sha1": "7119fca76789"
+    },
+    {
+      "id": "npc_cover_150",
+      "filename": "npc_cover_150.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_150.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_150.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_16 (8) (1).png",
+      "sha1": "e2bad7d119f5"
+    },
+    {
+      "id": "npc_cover_151",
+      "filename": "npc_cover_151.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_151.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_151.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_16 (9) (1).png",
+      "sha1": "7b5e6bef8ede"
+    },
+    {
+      "id": "npc_cover_152",
+      "filename": "npc_cover_152.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_152.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_152.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ChatGPT Image 30_06_2026, 20_15_17 (10) (1).png",
+      "sha1": "8eba485bca33"
+    },
+    {
+      "id": "npc_cover_153",
+      "filename": "npc_cover_153.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_153.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_153.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Cloud-Calling-Cover-PP1.jpg",
+      "sha1": "041d424bb14b"
+    },
+    {
+      "id": "npc_cover_154",
+      "filename": "npc_cover_154.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_154.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_154.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Coloration-Album-Cover-PP1.jpg",
+      "sha1": "dcc6f6425d01"
+    },
+    {
+      "id": "npc_cover_155",
+      "filename": "npc_cover_155.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_155.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_155.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Divide-PP1.jpg",
+      "sha1": "36b0cf89ca9f"
+    },
+    {
+      "id": "npc_cover_156",
+      "filename": "npc_cover_156.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_156.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_156.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Free-Flow-PP1.jpg",
+      "sha1": "ecb8d026f4b8"
+    },
+    {
+      "id": "npc_cover_157",
+      "filename": "npc_cover_157.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_157.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_157.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Furrows-Album-Cover-PP1.jpg",
+      "sha1": "22ffd2d190e4"
+    },
+    {
+      "id": "npc_cover_158",
+      "filename": "npc_cover_158.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_158.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_158.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Gemini_Generated_Image_ehyau3ehyau3ehya.png",
+      "sha1": "cf1e442b7ae1"
+    },
+    {
+      "id": "npc_cover_159",
+      "filename": "npc_cover_159.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_159.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_159.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Mountain-Album-Cover-PP3.jpg",
+      "sha1": "f71b6ae97848"
+    },
+    {
+      "id": "npc_cover_160",
+      "filename": "npc_cover_160.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_160.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_160.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Neural-Memories-Cover-PP1.jpg",
+      "sha1": "e4d6ec1c4a57"
+    },
+    {
+      "id": "npc_cover_161",
+      "filename": "npc_cover_161.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_161.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_161.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "New-Earth-PP1.jpg",
+      "sha1": "1f6ae0771651"
+    },
+    {
+      "id": "npc_cover_162",
+      "filename": "npc_cover_162.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_162.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_162.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Portal-2-Album-Cover-PP1.jpg",
+      "sha1": "8f7d80ba78ff"
+    },
+    {
+      "id": "npc_cover_163",
+      "filename": "npc_cover_163.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_163.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_163.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Portal-Album-Cover-PP1.jpg",
+      "sha1": "f7c830f5d47d"
+    },
+    {
+      "id": "npc_cover_164",
+      "filename": "npc_cover_164.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_164.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_164.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Spatial-Album-Cover-PP1.jpg",
+      "sha1": "df7976f20a51"
+    },
+    {
+      "id": "npc_cover_165",
+      "filename": "npc_cover_165.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_165.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_165.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Sun-Down-Cover-PP1.jpg",
+      "sha1": "052a431a2efe"
+    },
+    {
+      "id": "npc_cover_166",
+      "filename": "npc_cover_166.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_166.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_166.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.27.15.png",
+      "sha1": "5001e372858a"
+    },
+    {
+      "id": "npc_cover_167",
+      "filename": "npc_cover_167.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_167.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_167.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.31.png",
+      "sha1": "4a49aa5b8ebf"
+    },
+    {
+      "id": "npc_cover_168",
+      "filename": "npc_cover_168.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_168.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_168.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.37.png",
+      "sha1": "912b9c22a9f9"
+    },
+    {
+      "id": "npc_cover_169",
+      "filename": "npc_cover_169.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_169.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_169.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.39.png",
+      "sha1": "8d6cff6342db"
+    },
+    {
+      "id": "npc_cover_170",
+      "filename": "npc_cover_170.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_170.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_170.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.44.png",
+      "sha1": "aa43742da9aa"
+    },
+    {
+      "id": "npc_cover_171",
+      "filename": "npc_cover_171.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_171.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_171.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.47.png",
+      "sha1": "e24faa8583f2"
+    },
+    {
+      "id": "npc_cover_172",
+      "filename": "npc_cover_172.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_172.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_172.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.30.50.png",
+      "sha1": "aa5fc2224e0d"
+    },
+    {
+      "id": "npc_cover_173",
+      "filename": "npc_cover_173.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_173.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_173.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.35.png",
+      "sha1": "f1086a1d0cd9"
+    },
+    {
+      "id": "npc_cover_174",
+      "filename": "npc_cover_174.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_174.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_174.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.39.png",
+      "sha1": "25da2a6518e3"
+    },
+    {
+      "id": "npc_cover_175",
+      "filename": "npc_cover_175.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_175.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_175.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.41.png",
+      "sha1": "d3348d2ad9d3"
+    },
+    {
+      "id": "npc_cover_176",
+      "filename": "npc_cover_176.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_176.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_176.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.57 (1).png",
+      "sha1": "976b2294bca6"
+    },
+    {
+      "id": "npc_cover_177",
+      "filename": "npc_cover_177.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_177.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_177.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.57.png",
+      "sha1": "a4bee1058304"
+    },
+    {
+      "id": "npc_cover_178",
+      "filename": "npc_cover_178.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_178.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_178.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.31.58.png",
+      "sha1": "88f184c2082e"
+    },
+    {
+      "id": "npc_cover_179",
+      "filename": "npc_cover_179.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_179.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_179.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.32.00 (1).png",
+      "sha1": "422b09af06d1"
+    },
+    {
+      "id": "npc_cover_180",
+      "filename": "npc_cover_180.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_180.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_180.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.32.00.png",
+      "sha1": "5040475912f6"
+    },
+    {
+      "id": "npc_cover_181",
+      "filename": "npc_cover_181.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_181.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_181.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.08.png",
+      "sha1": "cec1d0639682"
+    },
+    {
+      "id": "npc_cover_182",
+      "filename": "npc_cover_182.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_182.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_182.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.11.png",
+      "sha1": "8d02116525d9"
+    },
+    {
+      "id": "npc_cover_183",
+      "filename": "npc_cover_183.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_183.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_183.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.21.png",
+      "sha1": "f3a2316fea68"
+    },
+    {
+      "id": "npc_cover_184",
+      "filename": "npc_cover_184.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_184.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_184.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.25.png",
+      "sha1": "82892e4a45ac"
+    },
+    {
+      "id": "npc_cover_185",
+      "filename": "npc_cover_185.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_185.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_185.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.28.png",
+      "sha1": "9ad0515c075a"
+    },
+    {
+      "id": "npc_cover_186",
+      "filename": "npc_cover_186.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_186.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_186.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.29.png",
+      "sha1": "04c33d7fa8d1"
+    },
+    {
+      "id": "npc_cover_187",
+      "filename": "npc_cover_187.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_187.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_187.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.37.png",
+      "sha1": "c58c87e28f5c"
+    },
+    {
+      "id": "npc_cover_188",
+      "filename": "npc_cover_188.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_188.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_188.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.33.40.png",
+      "sha1": "06f2813968ce"
+    },
+    {
+      "id": "npc_cover_189",
+      "filename": "npc_cover_189.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_189.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_189.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.36.47.png",
+      "sha1": "c9308eb2a06a"
+    },
+    {
+      "id": "npc_cover_190",
+      "filename": "npc_cover_190.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_190.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_190.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.36.53.png",
+      "sha1": "4bbd67427935"
+    },
+    {
+      "id": "npc_cover_191",
+      "filename": "npc_cover_191.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_191.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_191.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.36.54.png",
+      "sha1": "56a7696e0ea7"
+    },
+    {
+      "id": "npc_cover_192",
+      "filename": "npc_cover_192.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_192.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_192.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.37.04.png",
+      "sha1": "a699040ca666"
+    },
+    {
+      "id": "npc_cover_193",
+      "filename": "npc_cover_193.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_193.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_193.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.37.09.png",
+      "sha1": "4cfb4fdf0525"
+    },
+    {
+      "id": "npc_cover_194",
+      "filename": "npc_cover_194.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_194.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_194.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.37.12.png",
+      "sha1": "b6b979ea7f09"
+    },
+    {
+      "id": "npc_cover_195",
+      "filename": "npc_cover_195.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_195.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_195.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.43.55.png",
+      "sha1": "76357678ed31"
+    },
+    {
+      "id": "npc_cover_196",
+      "filename": "npc_cover_196.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_196.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_196.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.43.59.png",
+      "sha1": "ffffef040050"
+    },
+    {
+      "id": "npc_cover_197",
+      "filename": "npc_cover_197.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_197.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_197.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.01.png",
+      "sha1": "ceae6210f130"
+    },
+    {
+      "id": "npc_cover_198",
+      "filename": "npc_cover_198.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_198.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_198.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.03.png",
+      "sha1": "af797fb872c8"
+    },
+    {
+      "id": "npc_cover_199",
+      "filename": "npc_cover_199.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_199.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_199.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.10.png",
+      "sha1": "91316efcce51"
+    },
+    {
+      "id": "npc_cover_200",
+      "filename": "npc_cover_200.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_200.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_200.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.11.png",
+      "sha1": "2033ac11e3d4"
+    },
+    {
+      "id": "npc_cover_201",
+      "filename": "npc_cover_201.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_201.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_201.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.16.png",
+      "sha1": "993319229227"
+    },
+    {
+      "id": "npc_cover_202",
+      "filename": "npc_cover_202.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_202.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_202.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.18.png",
+      "sha1": "fb17405b88c3"
+    },
+    {
+      "id": "npc_cover_203",
+      "filename": "npc_cover_203.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_203.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_203.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.21 (1).png",
+      "sha1": "39aa74113923"
+    },
+    {
+      "id": "npc_cover_204",
+      "filename": "npc_cover_204.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_204.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_204.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "Untitled - 29 de junho de 2026 #U00e0s 01.44.21.png",
+      "sha1": "2f8c1ea33b98"
+    },
+    {
+      "id": "npc_cover_205",
+      "filename": "npc_cover_205.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_205.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_205.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "a107add8e1ff19a18491e6eb63bcaba5.jpg",
+      "sha1": "ce5390f7a34b"
+    },
+    {
+      "id": "npc_cover_206",
+      "filename": "npc_cover_206.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_206.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_206.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "a2acd436-2425-431f-a277-9c66ca6335a3.jpg",
+      "sha1": "d63d9ca9ef02"
+    },
+    {
+      "id": "npc_cover_207",
+      "filename": "npc_cover_207.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_207.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_207.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "a7482623-2aba-446c-af3c-e83541db4b88.jpg",
+      "sha1": "66c307447181"
+    },
+    {
+      "id": "npc_cover_208",
+      "filename": "npc_cover_208.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_208.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_208.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "a9ab656517ef4675d72caf26d54c4d9d.jpg",
+      "sha1": "3a7258c8bd13"
+    },
+    {
+      "id": "npc_cover_209",
+      "filename": "npc_cover_209.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_209.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_209.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ab57a9df-a2a5-4696-8bb0-18cb050a317f.jpg",
+      "sha1": "05e3123303d3"
+    },
+    {
+      "id": "npc_cover_210",
+      "filename": "npc_cover_210.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_210.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_210.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "abde3884-cac5-49e9-9111-dc4476abfd42.jpg",
+      "sha1": "574a42232315"
+    },
+    {
+      "id": "npc_cover_211",
+      "filename": "npc_cover_211.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_211.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_211.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ad90dfe0-d373-4717-b628-44746832cfdf.jpg",
+      "sha1": "7b7bffff6ea4"
+    },
+    {
+      "id": "npc_cover_212",
+      "filename": "npc_cover_212.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_212.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_212.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ae627164-fe9b-47c9-966b-64b0d29b752a.jpg",
+      "sha1": "11909e5b562a"
+    },
+    {
+      "id": "npc_cover_213",
+      "filename": "npc_cover_213.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_213.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_213.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "afca2fa9231598f4b8cc4a802795c5b1.jpg",
+      "sha1": "3710d861dd08"
+    },
+    {
+      "id": "npc_cover_214",
+      "filename": "npc_cover_214.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_214.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_214.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "afed33ee-84db-44a2-88c2-f28f39c2944a.jpg",
+      "sha1": "432fd5da881b"
+    },
+    {
+      "id": "npc_cover_215",
+      "filename": "npc_cover_215.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_215.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_215.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "b148955af63694adb2cf62a432361c60.jpg",
+      "sha1": "1cb838655c55"
+    },
+    {
+      "id": "npc_cover_216",
+      "filename": "npc_cover_216.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_216.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_216.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "b712b571e57fefba392056c3746db25b.jpg",
+      "sha1": "96b1f3de57b1"
+    },
+    {
+      "id": "npc_cover_217",
+      "filename": "npc_cover_217.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_217.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_217.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "bb8a3ebc-0e02-4dea-9620-04d03380f6b1.jpg",
+      "sha1": "05ee4ec7ace6"
+    },
+    {
+      "id": "npc_cover_218",
+      "filename": "npc_cover_218.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_218.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_218.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "c056b42b-e115-4722-858f-f4381f43bc79.jpg",
+      "sha1": "9ea6fcb396a4"
+    },
+    {
+      "id": "npc_cover_219",
+      "filename": "npc_cover_219.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_219.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_219.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "c8fb7d15-2254-485d-ac9d-8dc41a09d1e3.jpg",
+      "sha1": "36a0f25c45f0"
+    },
+    {
+      "id": "npc_cover_220",
+      "filename": "npc_cover_220.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_220.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_220.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "c9415ab9-176e-4614-893e-6ed1e49f4893.jpg",
+      "sha1": "6a908dd8cefc"
+    },
+    {
+      "id": "npc_cover_221",
+      "filename": "npc_cover_221.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_221.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_221.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ccf310cf-89b9-41c6-93d6-f48badefb638.jpg",
+      "sha1": "c80bb6c6a25a"
+    },
+    {
+      "id": "npc_cover_222",
+      "filename": "npc_cover_222.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_222.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_222.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d077c87f5a89f6c3a4c889940d84776f.jpg",
+      "sha1": "5d56249d2df2"
+    },
+    {
+      "id": "npc_cover_223",
+      "filename": "npc_cover_223.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_223.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_223.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d2042b0a-91af-430b-aa40-9d8e460d6e9b.jpg",
+      "sha1": "3af1949b3f1b"
+    },
+    {
+      "id": "npc_cover_224",
+      "filename": "npc_cover_224.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_224.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_224.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d40307fd9c8ec25ce118a1e45c4a3881.jpg",
+      "sha1": "3015f98d63f7"
+    },
+    {
+      "id": "npc_cover_225",
+      "filename": "npc_cover_225.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_225.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_225.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d452cde3-7171-4b1b-acb8-1254c3b14de5.jpg",
+      "sha1": "1e83e5613fdf"
+    },
+    {
+      "id": "npc_cover_226",
+      "filename": "npc_cover_226.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_226.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_226.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d77b009860c98a11d0a6cc4fc00f5f65.jpg",
+      "sha1": "fb8a434efc85"
+    },
+    {
+      "id": "npc_cover_227",
+      "filename": "npc_cover_227.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_227.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_227.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "d8ed6299-d826-45d8-8a98-4293024aae15.jpg",
+      "sha1": "30c4645a8a31"
+    },
+    {
+      "id": "npc_cover_228",
+      "filename": "npc_cover_228.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_228.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_228.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "dc4185d5a090d83be3b5348bf764dc13.jpg",
+      "sha1": "81387609b493"
+    },
+    {
+      "id": "npc_cover_229",
+      "filename": "npc_cover_229.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_229.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_229.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "e5645f4d797924de95d2e89ed66f3427.jpg",
+      "sha1": "af302404dc3d"
+    },
+    {
+      "id": "npc_cover_230",
+      "filename": "npc_cover_230.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_230.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_230.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "e70bd756-6407-4808-ac65-98763efb5d69.jpg",
+      "sha1": "248b8d5e0852"
+    },
+    {
+      "id": "npc_cover_231",
+      "filename": "npc_cover_231.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_231.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_231.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "e7cd93f8-fc09-4659-a7d7-f3d98dd2042e.jpg",
+      "sha1": "beede737e1e6"
+    },
+    {
+      "id": "npc_cover_232",
+      "filename": "npc_cover_232.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_232.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_232.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "f5a240df98ca0b8e888efb3ad5912db7.jpg",
+      "sha1": "9381d0ca6c93"
+    },
+    {
+      "id": "npc_cover_233",
+      "filename": "npc_cover_233.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_233.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_233.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "f7efeda4-9528-4112-b47c-714e3f11dd5f.jpg",
+      "sha1": "a1e786098d99"
+    },
+    {
+      "id": "npc_cover_234",
+      "filename": "npc_cover_234.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_234.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_234.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "fa7fbcd1-2614-483b-870f-c1d3ca8fb58e.jpg",
+      "sha1": "956aa516ec50"
+    },
+    {
+      "id": "npc_cover_235",
+      "filename": "npc_cover_235.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_235.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_235.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "fe2a6c87771cbbd4b46fc65d93696ecb.jpg",
+      "sha1": "8e43f22db677"
+    },
+    {
+      "id": "npc_cover_236",
+      "filename": "npc_cover_236.jpg",
+      "path": "backend/assets/npc_covers/npc_cover_236.jpg",
+      "url": "/api/assets/npc-covers/npc_cover_236.jpg",
+      "width": 512,
+      "height": 512,
+      "source_file": "ff67bb52d03e35f2dc4e08d3a715a0ce.jpg",
+      "sha1": "49dc89210c4f"
+    }
+  ]
+}

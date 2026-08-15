@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Rising Star: Music Mogul",
+    "slug": "rising-star-music-mogul",
+    "version": "3.0.67",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "risingstar",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Personalize seu perfil de artista com fotos",
+        "NSPhotoLibraryAddUsageDescription": "Salve covers e imagens do seu artista"
+      },
+      "bundleIdentifier": "com.emergent.risingpreview.yw6xpd",
+      "buildNumber": "67"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "package": "com.emergent.risingpreview.yw6xpd",
+      "versionCode": 67
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-image.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#000000",
+      "barStyle": "light-content"
+    }
+  }
+}
